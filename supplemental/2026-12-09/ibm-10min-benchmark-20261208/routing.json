@@ -1,0 +1,377 @@
+{
+  "physical_patch": [
+    78,
+    69,
+    89,
+    68,
+    70,
+    88,
+    90,
+    67,
+    71,
+    87,
+    91,
+    57,
+    66,
+    58,
+    72,
+    86,
+    97,
+    92,
+    98,
+    47,
+    65,
+    51,
+    73,
+    85,
+    107,
+    93,
+    111,
+    46,
+    48,
+    64,
+    77,
+    50
+  ],
+  "topology_url": "https://raw.githubusercontent.com/Qiskit/qiskit-ibm-runtime/main/qiskit_ibm_runtime/fake_provider/backends/fez/conf_fez.json",
+  "rows": [
+    {
+      "method": "RAACS",
+      "bank": "280101",
+      "weight": 21280,
+      "cz": 149,
+      "depth_2q": 61,
+      "selected_seed": 17,
+      "routes": [
+        [
+          149,
+          61,
+          17
+        ],
+        [
+          152,
+          67,
+          41
+        ],
+        [
+          150,
+          61,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280101/484633cc5094079d57f7706473c3478fd21fb61a1edb7f640585ef780605b517.qpy"
+    },
+    {
+      "method": "RAACS",
+      "bank": "280101",
+      "weight": 21280,
+      "cz": 140,
+      "depth_2q": 41,
+      "selected_seed": 41,
+      "routes": [
+        [
+          152,
+          47,
+          17
+        ],
+        [
+          140,
+          41,
+          41
+        ],
+        [
+          148,
+          41,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280101/7c7c6c66f9e2f97f87ec8261c1a5a9dbe499a4ab7965dda1ef5d07164cfaf7a8.qpy"
+    },
+    {
+      "method": "RAACS",
+      "bank": "280101",
+      "weight": 21280,
+      "cz": 149,
+      "depth_2q": 61,
+      "selected_seed": 17,
+      "routes": [
+        [
+          149,
+          61,
+          17
+        ],
+        [
+          152,
+          67,
+          41
+        ],
+        [
+          150,
+          61,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280101/8c12ee5ca4a9b004bef663b781fa0b4eede9b86b3e4021d26ccec42b33740841.qpy"
+    },
+    {
+      "method": "RAACS",
+      "bank": "280101",
+      "weight": 21280,
+      "cz": 146,
+      "depth_2q": 41,
+      "selected_seed": 41,
+      "routes": [
+        [
+          157,
+          64,
+          17
+        ],
+        [
+          146,
+          41,
+          41
+        ],
+        [
+          152,
+          51,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280101/c82b2b861f7d44470b55a70e746a31f12c19a58a6a68426dfb29f954e1831182.qpy"
+    },
+    {
+      "method": "RAACS",
+      "bank": "280102",
+      "weight": 21280,
+      "cz": 213,
+      "depth_2q": 68,
+      "selected_seed": 83,
+      "routes": [
+        [
+          225,
+          67,
+          17
+        ],
+        [
+          224,
+          71,
+          41
+        ],
+        [
+          213,
+          68,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280102/105793db8a19ae2bf8017321b87169e7ec4d6dafd4479e74497cf37de50cc5ad.qpy"
+    },
+    {
+      "method": "RAACS",
+      "bank": "280102",
+      "weight": 21280,
+      "cz": 187,
+      "depth_2q": 64,
+      "selected_seed": 41,
+      "routes": [
+        [
+          211,
+          69,
+          17
+        ],
+        [
+          187,
+          64,
+          41
+        ],
+        [
+          212,
+          71,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280102/2720de80d30be0478e2ade0ff44ded8078302bceba3b845e550f10ae827b5afa.qpy"
+    },
+    {
+      "method": "RAACS",
+      "bank": "280102",
+      "weight": 21280,
+      "cz": 213,
+      "depth_2q": 68,
+      "selected_seed": 83,
+      "routes": [
+        [
+          225,
+          67,
+          17
+        ],
+        [
+          224,
+          71,
+          41
+        ],
+        [
+          213,
+          68,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280102/2b74351d395fed687bffa2a93285c42edbef6713e58fc7ec1d620241334a7828.qpy"
+    },
+    {
+      "method": "RAACS",
+      "bank": "280102",
+      "weight": 21280,
+      "cz": 202,
+      "depth_2q": 64,
+      "selected_seed": 83,
+      "routes": [
+        [
+          216,
+          66,
+          17
+        ],
+        [
+          206,
+          85,
+          41
+        ],
+        [
+          202,
+          64,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280102/f3fba5382c1c45c6a6529f08787f7c1714b17bc89987272335f84a8050b831a0.qpy"
+    },
+    {
+      "method": "RAACS",
+      "bank": "280103",
+      "weight": 21280,
+      "cz": 117,
+      "depth_2q": 39,
+      "selected_seed": 41,
+      "routes": [
+        [
+          122,
+          44,
+          17
+        ],
+        [
+          117,
+          39,
+          41
+        ],
+        [
+          117,
+          42,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280103/11617d2729071f50d14ead293289756afd66250d91b77fec925cddc0f1daa1b7.qpy"
+    },
+    {
+      "method": "RAACS",
+      "bank": "280103",
+      "weight": 21280,
+      "cz": 111,
+      "depth_2q": 39,
+      "selected_seed": 17,
+      "routes": [
+        [
+          111,
+          39,
+          17
+        ],
+        [
+          117,
+          39,
+          41
+        ],
+        [
+          111,
+          41,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280103/44294bf976bec5a5883dad6859a553b12cd9fe645f5c5f58bc3a2a5d4d54fcd9.qpy"
+    },
+    {
+      "method": "RAACS",
+      "bank": "280103",
+      "weight": 21280,
+      "cz": 117,
+      "depth_2q": 39,
+      "selected_seed": 41,
+      "routes": [
+        [
+          122,
+          44,
+          17
+        ],
+        [
+          117,
+          39,
+          41
+        ],
+        [
+          117,
+          42,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280103/463cefae9fa5cdb021224d52fccfbcfd371a253174b671665c7c46ca86861527.qpy"
+    },
+    {
+      "method": "RAACS",
+      "bank": "280103",
+      "weight": 21280,
+      "cz": 111,
+      "depth_2q": 42,
+      "selected_seed": 41,
+      "routes": [
+        [
+          117,
+          41,
+          17
+        ],
+        [
+          111,
+          42,
+          41
+        ],
+        [
+          123,
+          39,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/N2-32-R1p2-P2/280103/7f05d49a9786459b343030c3ab1e568a7da0e330af29d3affcbb54d8c57c27c8.qpy"
+    },
+    {
+      "method": "compressed LUCJ L1",
+      "bank": "fixed",
+      "weight": 1,
+      "cz": 1176,
+      "depth_2q": 165,
+      "selected_seed": 41,
+      "routes": [
+        [
+          1333,
+          330,
+          17
+        ],
+        [
+          1176,
+          165,
+          41
+        ],
+        [
+          1236,
+          224,
+          83
+        ]
+      ],
+      "file": "/LOCAL_STUDY_SOURCES/outputs/raacs-lucj-sqdrift-paper-aligned-plan-2026-10-25/execution-v1/prepared/N2-32-R1p2-P2/C_LUCJ_COMPRESSED_L1-L1/sampling.qpy"
+    }
+  ]
+}

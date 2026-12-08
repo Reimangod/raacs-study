@@ -1,0 +1,17 @@
+{
+  "7000": {
+    "file_sha256": "325a02212951f67d8d8a549e3ba3f0485b1b70b18e5456b1a86637b99cb24b7d",
+    "pilot_shots": 14880,
+    "reference_sha256": "844496540d657ece556f1d8c2224766cc2302d6d6b5a84610d79e309b4808ee7"
+  },
+  "7001": {
+    "file_sha256": "7ec57b9396fbe70b216b54dec11a0fe6be3041feea79d5ea526250b82b807b94",
+    "pilot_shots": 14880,
+    "reference_sha256": "844496540d657ece556f1d8c2224766cc2302d6d6b5a84610d79e309b4808ee7"
+  },
+  "7002": {
+    "file_sha256": "4532ab3b683ea56e9c4fd562bd739ee328e83af7e33a184c22876addadd78861",
+    "pilot_shots": 14880,
+    "reference_sha256": "844496540d657ece556f1d8c2224766cc2302d6d6b5a84610d79e309b4808ee7"
+  }
+}
