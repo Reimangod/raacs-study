@@ -1,0 +1,10 @@
+{
+  "additional_construction_runs": 400,
+  "cumulative_RAACS_and_ADAPT_constructions": 940,
+  "fixed_score_diagnostic_candidates": 768,
+  "full_goal_complete": false,
+  "phase3_postprocessing_passed": true,
+  "requirements_status": "requirements-status.json",
+  "spin_diagnostic_sources": 80,
+  "status": "VERIFIED_PROGRESS"
+}

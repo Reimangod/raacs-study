@@ -1,0 +1,101 @@
+{
+  "scope": "Exploratory noiseless simulation; no independent confirmatory claim; baseline readouts share samples; seed labels do not imply shared random draws.",
+  "results": [
+    {
+      "variant": "phase1-aligned-R3",
+      "case": "LiH_R1.5",
+      "R": 3,
+      "n": 10,
+      "mean_error_mHa": 1.1242445882082563,
+      "sd_error_mHa": 0.0
+    },
+    {
+      "variant": "phase1-aligned-R3",
+      "case": "LiH_R3.0",
+      "R": 3,
+      "n": 10,
+      "mean_error_mHa": 0.14079162696134517,
+      "sd_error_mHa": 0.0
+    },
+    {
+      "variant": "phase1-aligned-R4",
+      "case": "LiH_R1.5",
+      "R": 4,
+      "n": 10,
+      "mean_error_mHa": 0.5535294874290386,
+      "sd_error_mHa": 0.0
+    },
+    {
+      "variant": "phase1-aligned-R4",
+      "case": "LiH_R3.0",
+      "R": 4,
+      "n": 10,
+      "mean_error_mHa": 0.06948701573428195,
+      "sd_error_mHa": 0.0
+    },
+    {
+      "variant": "phase1-aligned-R5",
+      "case": "LiH_R1.5",
+      "R": 5,
+      "n": 10,
+      "mean_error_mHa": -8.881784197001252e-13,
+      "sd_error_mHa": 0.0
+    },
+    {
+      "variant": "phase1-aligned-R5",
+      "case": "LiH_R3.0",
+      "R": 5,
+      "n": 10,
+      "mean_error_mHa": 8.881784197001252e-13,
+      "sd_error_mHa": 0.0
+    },
+    {
+      "variant": "phase1-native",
+      "case": "LiH_R1.5",
+      "R": 3,
+      "n": 10,
+      "mean_error_mHa": 16.072300226977454,
+      "sd_error_mHa": 5.2522113788259785
+    },
+    {
+      "variant": "phase1-native",
+      "case": "LiH_R1.5",
+      "R": 4,
+      "n": 10,
+      "mean_error_mHa": 0.5535294874290386,
+      "sd_error_mHa": 0.0
+    },
+    {
+      "variant": "phase1-native",
+      "case": "LiH_R1.5",
+      "R": 5,
+      "n": 10,
+      "mean_error_mHa": -8.881784197001252e-13,
+      "sd_error_mHa": 0.0
+    },
+    {
+      "variant": "phase1-native",
+      "case": "LiH_R3.0",
+      "R": 3,
+      "n": 10,
+      "mean_error_mHa": 57.15714550744408,
+      "sd_error_mHa": 30.05025702341754
+    },
+    {
+      "variant": "phase1-native",
+      "case": "LiH_R3.0",
+      "R": 4,
+      "n": 10,
+      "mean_error_mHa": 0.06948701573410432,
+      "sd_error_mHa": 3.744889033148481e-13
+    },
+    {
+      "variant": "phase1-native",
+      "case": "LiH_R3.0",
+      "R": 5,
+      "n": 10,
+      "mean_error_mHa": 8.881784197001252e-13,
+      "sd_error_mHa": 0.0
+    }
+  ]
+}

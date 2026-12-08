@@ -1,0 +1,658 @@
+{
+  "CPU_cap_seconds": 60,
+  "caveats": [
+    "Original ADAPT search uses raw Sz-sector CI, not forced S0; native energies/spin are retained.",
+    "Common final product R8 is auxiliary; raw HF-first exact-S0 cross-readout will also be reported.",
+    "HF-separated-exact2 differs from original paper greedy pool initializer.",
+    "No original paper figure reproduction or independent confirmatory claim."
+  ],
+  "controller_sha256": "20ce98653618a6a2e7492324790d92c5e7cb3d42b096147b889d936b27f304dd",
+  "final_reserve_fraction": 0.5,
+  "jobs": [
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "adapt-qsci",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "method": "hf-separated-exact2",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "adapt-qsci",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "method": "hf-separated-exact2",
+      "seed": 120419
+    }
+  ],
+  "schema": "adapt64-v1",
+  "scope": "extension of existing qualified implementations to raw search cap64 and final common product R8",
+  "software_manifest": "phase3-protocol.json",
+  "total_model_shots": 100000,
+  "workers": 2
+}

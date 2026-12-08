@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "exit_code": 0,
+      "log": "analyze_phase3.log",
+      "script": "analyze_phase3.py"
+    },
+    {
+      "exit_code": 0,
+      "log": "spin_space_diagnostic.log",
+      "script": "spin_space_diagnostic.py"
+    },
+    {
+      "exit_code": 0,
+      "log": "plot_phase3.log",
+      "script": "plot_phase3.py"
+    }
+  ]
+}
