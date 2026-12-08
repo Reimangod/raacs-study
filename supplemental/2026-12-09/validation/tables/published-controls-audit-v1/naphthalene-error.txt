@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/LOCAL_CHECKOUT/work/raacs-validation-20261201/naphthalene_reference.py", line 39, in <module>
+    with threadpool_limits(limits=1):run()
+                                     ^^^^^
+  File "/LOCAL_CHECKOUT/work/raacs-validation-20261201/naphthalene_reference.py", line 30, in run
+    assert solver.converged and residual<2e-7 and abs(ss)<1e-7,(label,solver.converged,residual,ss)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('HF', np.False_, np.float64(6.522351211386958e-08), np.float64(-2.353672812205332e-14))

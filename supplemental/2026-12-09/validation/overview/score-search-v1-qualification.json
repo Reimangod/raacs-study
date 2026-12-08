@@ -1,0 +1,60 @@
+{
+  "engineering_trials": 8,
+  "independent_gradient_finite_differences": 8,
+  "max_gradient_difference": 5.28703192337332e-11,
+  "max_score_difference": 4.718447854656915e-16,
+  "native_full_rank_checks": 29,
+  "scope": "Ranking formulas and full engine pilot; no full QRE implementation claim",
+  "score_values_checked": 7239,
+  "status": "PASSED",
+  "trials": [
+    {
+      "candidates": 232,
+      "criterion": "full",
+      "fallbacks": 0,
+      "stop": "CANDIDATE_CAP"
+    },
+    {
+      "candidates": 232,
+      "criterion": "noactivation",
+      "fallbacks": 0,
+      "stop": "CANDIDATE_CAP"
+    },
+    {
+      "candidates": 232,
+      "criterion": "noresource",
+      "fallbacks": 0,
+      "stop": "CANDIDATE_CAP"
+    },
+    {
+      "candidates": 232,
+      "criterion": "residual",
+      "fallbacks": 0,
+      "stop": "CANDIDATE_CAP"
+    },
+    {
+      "candidates": 232,
+      "criterion": "CIgradient",
+      "fallbacks": 0,
+      "stop": "CANDIDATE_CAP"
+    },
+    {
+      "candidates": 232,
+      "criterion": "same_pool_QRE",
+      "fallbacks": 0,
+      "stop": "CANDIDATE_CAP"
+    },
+    {
+      "candidates": 232,
+      "criterion": "random",
+      "fallbacks": 0,
+      "stop": "CANDIDATE_CAP"
+    },
+    {
+      "candidates": 232,
+      "criterion": "full_no_positive_filter",
+      "fallbacks": 0,
+      "stop": "CANDIDATE_CAP"
+    }
+  ]
+}

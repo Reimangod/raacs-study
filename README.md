@@ -10,9 +10,10 @@ RAACS builds a small bank of sampling circuits to collect electronic
 configurations. Classical configuration interaction (CI) identifies useful
 configurations and guides the next circuit operations. This repository contains
 the method, recorded simulation results, LUCJ and SqDRIFT comparisons, and tools
-to reproduce the saved tables and figures.
+to reproduce the saved tables and figures. The supplemental experiments include
+two IBM Quantum hardware datasets and further classical and simulation controls.
 
-![RAACS workflow showing the quantum sampling and classical selection steps. The quantum steps in this dataset were simulated.](docs/figures/raacs-workflow.svg)
+![RAACS workflow showing the sampling and classical selection steps.](docs/figures/raacs-workflow.svg)
 
 ## Start here
 
@@ -20,6 +21,7 @@ to reproduce the saved tables and figures.
 |---|---|
 | Understand RAACS | [Method](docs/METHOD.md) |
 | Find results for a molecule | [Results and figure guide](results/README.md) |
+| Inspect the additional simulations and IBM hardware results | [Supplemental experiments](supplemental/2026-12-09/README.md) |
 | Work with the numerical data | [Data guide](data/README.md) and [catalog](data/catalog.csv) |
 | Reproduce tables and figures | [Reproduction instructions](docs/REPRODUCTION.md) |
 | Interpret the comparisons | [Definitions](docs/DATA_DICTIONARY.md) and [limitations](docs/LIMITATIONS.md) |
@@ -40,7 +42,7 @@ The summary appears in `reproduced/endpoint-summary.csv` and the figures in
 `reproduced/figures/`. No GPU, quantum hardware, or raw-archive download is needed.
 These commands reuse saved data; they do not repeat molecular sampling.
 
-## Dataset
+## Original simulation dataset
 
 | Molecule | Geometry | Qubits |
 |---|---|---:|
@@ -60,7 +62,8 @@ results, including failed or dimension-unreached readouts, remain in the data.
 
 - **Energy** is evaluated after classical CI, not necessarily on a sampling circuit.
 - **Recovery** is correlation-energy recovery, not recovery from noise.
-- **Shots** are noiseless simulation samples; hardware shots are zero.
+- **Shots in the original catalog** are noiseless simulation samples. Hardware
+  shots are recorded in the supplemental datasets.
 - **R** is the spin-string cap; **D** is the obtained determinant-space dimension.
 - **CNOT and depth** describe sampling circuits under the registered decomposition.
 

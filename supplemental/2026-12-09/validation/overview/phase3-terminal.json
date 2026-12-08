@@ -1,0 +1,2887 @@
+{
+  "elapsed_seconds": 938.4975888729095,
+  "failed": 0,
+  "records": [
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__BeH2_R2.5__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__H6_R2.2__120410.log",
+      "seed": 120410,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__BeH2_R2.5__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__H6_R2.2__120411.log",
+      "seed": 120411,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__BeH2_R2.5__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__H6_R2.2__120412.log",
+      "seed": 120412,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__BeH2_R2.5__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__H6_R2.2__120413.log",
+      "seed": 120413,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__BeH2_R2.5__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__H6_R2.2__120414.log",
+      "seed": 120414,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__BeH2_R2.5__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__H6_R2.2__120415.log",
+      "seed": 120415,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__BeH2_R2.5__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__H6_R2.2__120416.log",
+      "seed": 120416,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__BeH2_R2.5__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__H6_R2.2__120417.log",
+      "seed": 120417,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__BeH2_R2.5__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__H6_R2.2__120418.log",
+      "seed": 120418,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__BeH2_R2.5__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-screen__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-both__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-native__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D16-joint__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-native__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-screen__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-both__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 16,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D16-joint__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-native__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-screen__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-joint__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "joint"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/product-D64-both__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "product",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-screen__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "screen"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-native__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "native"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-both__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "both"
+    },
+    {
+      "D": 64,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "phase3-logs/raw-D64-joint__H6_R2.2__120419.log",
+      "seed": 120419,
+      "space": "raw",
+      "stage": "joint"
+    }
+  ],
+  "total": 320
+}

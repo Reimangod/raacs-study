@@ -1,0 +1,104 @@
+{
+  "checked_date": "2026-12-01",
+  "repository": {
+    "html_url": "https://github.com/Reimangod/raacs-study",
+    "private": false,
+    "created_at": "2026-10-31T12:48:11Z",
+    "pushed_at": "2026-11-02T02:53:02Z",
+    "updated_at": "2026-11-02T15:06:58Z",
+    "default_branch": "main"
+  },
+  "release": {
+    "tag_name": "data-v0.1.0",
+    "target_commitish": "e2fd71c77757ca0de2aecd5fc9f1664aba62e38a",
+    "created_at": "2026-10-31T13:25:20Z",
+    "published_at": "2026-10-31T13:26:11Z",
+    "draft": false,
+    "html_url": "https://github.com/Reimangod/raacs-study/releases/tag/data-v0.1.0",
+    "body_describes_private_preparation": true,
+    "brief_quote": "private preparation release"
+  },
+  "commits": [
+    {
+      "sha": "82b43d2d85cbd4bc250bfe2e15cd6566ce3c606e",
+      "author_date": "2026-11-02T02:53:02Z",
+      "committer_date": "2026-11-02T02:53:02Z",
+      "message": "Merge pull request #2 from Reimangod/maintenance/research-release-layout\n\nCurate the researcher-facing repository",
+      "verification": true,
+      "html_url": "https://github.com/Reimangod/raacs-study/commit/82b43d2d85cbd4bc250bfe2e15cd6566ce3c606e"
+    },
+    {
+      "sha": "5070b729566899171064c57ff97cd379c2b227bc",
+      "author_date": "2026-11-02T02:49:06Z",
+      "committer_date": "2026-11-02T02:49:06Z",
+      "message": "Curate a compact researcher-facing source and data layout",
+      "verification": false,
+      "html_url": "https://github.com/Reimangod/raacs-study/commit/5070b729566899171064c57ff97cd379c2b227bc"
+    },
+    {
+      "sha": "70bcaadc929fd8a291cfea02b4d49c54bda1f725",
+      "author_date": "2026-11-01T02:59:04Z",
+      "committer_date": "2026-11-01T02:59:04Z",
+      "message": "Merge pull request #1 from Reimangod/docs/readme-ci-polish\n\nPolish English study documentation and strengthen verification CI",
+      "verification": true,
+      "html_url": "https://github.com/Reimangod/raacs-study/commit/70bcaadc929fd8a291cfea02b4d49c54bda1f725"
+    },
+    {
+      "sha": "7b52236c4fc7b2601d48f9d4035355082c9b1891",
+      "author_date": "2026-11-01T02:56:31Z",
+      "committer_date": "2026-11-01T02:56:31Z",
+      "message": "Improve English study documentation and reproducibility CI",
+      "verification": false,
+      "html_url": "https://github.com/Reimangod/raacs-study/commit/7b52236c4fc7b2601d48f9d4035355082c9b1891"
+    },
+    {
+      "sha": "e2fd71c77757ca0de2aecd5fc9f1664aba62e38a",
+      "author_date": "2026-10-31T13:25:18Z",
+      "committer_date": "2026-10-31T13:25:18Z",
+      "message": "Document original method and implementation citations",
+      "verification": false,
+      "html_url": "https://github.com/Reimangod/raacs-study/commit/e2fd71c77757ca0de2aecd5fc9f1664aba62e38a"
+    },
+    {
+      "sha": "570ec0f446a83ad67b0ac0e49188749e63db543e",
+      "author_date": "2026-10-31T13:24:14Z",
+      "committer_date": "2026-10-31T13:24:14Z",
+      "message": "Verify all private release assets and complete archive delivery",
+      "verification": false,
+      "html_url": "https://github.com/Reimangod/raacs-study/commit/570ec0f446a83ad67b0ac0e49188749e63db543e"
+    },
+    {
+      "sha": "45e790f052e397aa5fd391a9d95fddf9eaba1195",
+      "author_date": "2026-10-31T13:19:35Z",
+      "committer_date": "2026-10-31T13:19:35Z",
+      "message": "Preserve parent export provenance and refresh full preservation checks",
+      "verification": false,
+      "html_url": "https://github.com/Reimangod/raacs-study/commit/45e790f052e397aa5fd391a9d95fddf9eaba1195"
+    },
+    {
+      "sha": "c530331b35f74cac2e44e8130c08c099391da863",
+      "author_date": "2026-10-31T13:12:15Z",
+      "committer_date": "2026-10-31T13:12:15Z",
+      "message": "Complete cost tables, policy inventory and fresh-clone verification",
+      "verification": false,
+      "html_url": "https://github.com/Reimangod/raacs-study/commit/c530331b35f74cac2e44e8130c08c099391da863"
+    },
+    {
+      "sha": "2da826a6bf7f55185fa533b6ec17a9ff0e820cef",
+      "author_date": "2026-10-31T13:05:16Z",
+      "committer_date": "2026-10-31T13:05:16Z",
+      "message": "Verify full archive preservation and add safe per-file data access",
+      "verification": false,
+      "html_url": "https://github.com/Reimangod/raacs-study/commit/2da826a6bf7f55185fa533b6ec17a9ff0e820cef"
+    },
+    {
+      "sha": "7d9f1bb700ae1df90bb5df47e56313f9c43509b2",
+      "author_date": "2026-10-31T12:56:32Z",
+      "committer_date": "2026-10-31T12:56:32Z",
+      "message": "Package RAACS policy, ten-condition data catalog and reproducible saved results",
+      "verification": false,
+      "html_url": "https://github.com/Reimangod/raacs-study/commit/7d9f1bb700ae1df90bb5df47e56313f9c43509b2"
+    }
+  ],
+  "conclusion": "GitHub reports a release publication timestamp on 2026-10-31, but its text explicitly describes a private preparation release. Current public visibility does not establish historical public visibility. Public priority before QRE v1 remains unproven."
+}
