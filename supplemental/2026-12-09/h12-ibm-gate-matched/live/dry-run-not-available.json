@@ -1,0 +1,4 @@
+{
+  "reason": "Installed SDK is below the documented v0.51.0 minimum.",
+  "sdk_version": "0.50.0"
+}

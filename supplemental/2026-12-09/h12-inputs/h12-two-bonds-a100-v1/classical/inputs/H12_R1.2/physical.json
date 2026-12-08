@@ -1,0 +1,135 @@
+{
+  "artifact_hashes": {
+    "integrals.npz": "72b57926b2d0d4741c5524c75f6bf6eeb037f5562771277098b32096bf850460",
+    "reference.npz": "369e5fe3ba79377062d6b92a5b26eb9951c7d51f75391a8cc43750579ca90246"
+  },
+  "basis": "STO-3G",
+  "case": "H12_R1.2",
+  "charge": 0,
+  "core_energy": 11.129711606726884,
+  "frozen_empty_reference": [
+    10,
+    11
+  ],
+  "frozen_occupied_reference": [
+    0,
+    1
+  ],
+  "geometry_Angstrom": [
+    [
+      "H",
+      [
+        0,
+        0,
+        0.0
+      ]
+    ],
+    [
+      "H",
+      [
+        0,
+        0,
+        1.2
+      ]
+    ],
+    [
+      "H",
+      [
+        0,
+        0,
+        2.4
+      ]
+    ],
+    [
+      "H",
+      [
+        0,
+        0,
+        3.5999999999999996
+      ]
+    ],
+    [
+      "H",
+      [
+        0,
+        0,
+        4.8
+      ]
+    ],
+    [
+      "H",
+      [
+        0,
+        0,
+        6.0
+      ]
+    ],
+    [
+      "H",
+      [
+        0,
+        0,
+        7.199999999999999
+      ]
+    ],
+    [
+      "H",
+      [
+        0,
+        0,
+        8.4
+      ]
+    ],
+    [
+      "H",
+      [
+        0,
+        0,
+        9.6
+      ]
+    ],
+    [
+      "H",
+      [
+        0,
+        0,
+        10.799999999999999
+      ]
+    ],
+    [
+      "H",
+      [
+        0,
+        0,
+        12.0
+      ]
+    ],
+    [
+      "H",
+      [
+        0,
+        0,
+        13.2
+      ]
+    ]
+  ],
+  "hf_energy_Ha": -6.021203012557146,
+  "hf_id": 16773120,
+  "n_qubits": 24,
+  "nalpha": 6,
+  "nbeta": 6,
+  "norb": 12,
+  "orbital_basis": "canonical RHF, symmetry=False",
+  "problem_id": "c3cfb4cb8c8314681a4cfe47bb7cedf881b26f841d0aa76b38e034c8c147b2e2",
+  "reference_active_orbitals": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "spin": 0
+}

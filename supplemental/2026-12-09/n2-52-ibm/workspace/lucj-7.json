@@ -1,0 +1,11 @@
+{
+  "cross_links": 7,
+  "maxiter_per_stage": 500,
+  "multi_stage_start": 9,
+  "multi_stage_step": 2,
+  "n_reps": 1,
+  "optimizer": "ffsim L-BFGS-B",
+  "origin": "Recomputed compressed double factorization from the published CCSD. The authors used a 50-layer starting schedule.",
+  "total_callback_count": 2500,
+  "wall_seconds": 76.37846633291338
+}

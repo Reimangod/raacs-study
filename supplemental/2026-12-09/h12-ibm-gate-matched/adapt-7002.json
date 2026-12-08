@@ -1,0 +1,300 @@
+{
+  "angles": [
+    [
+      "IIIIIIIIXXIIIIXYIIIIIIII",
+      0.13219838802814332
+    ],
+    [
+      "IIIIIIXXIIIIIIIIXYIIIIII",
+      0.08830966738347705
+    ],
+    [
+      "IIIIIIXIIXIIIIXIIYIIIIII",
+      -0.11192613428562088
+    ],
+    [
+      "IIXIIIIIIXIIIIXIIIIIIYII",
+      -0.09293766471848809
+    ],
+    [
+      "IIIIXIIIIXIIIIXIIIIYIIII",
+      -0.1129448009292848
+    ],
+    [
+      "IIIIIIIIIXXIIXYIIIIIIIII",
+      0.23494645715997617
+    ],
+    [
+      "XIIIIIIIIXIIIIXIIIIIIIIY",
+      -0.12556166634060056
+    ],
+    [
+      "IIIIIIIIIIXXXYIIIIIIIIII",
+      0.3323832214359949
+    ],
+    [
+      "IIIIIIIIXIIXXIIYIIIIIIII",
+      0.2637115175298696
+    ],
+    [
+      "IIIIIIXIIIIXXIIIIYIIIIII",
+      -0.2234734005180075
+    ],
+    [
+      "IIIIXIIIIIIXXIIIIIIYIIII",
+      -0.20111415190537166
+    ],
+    [
+      "IIIIIIXIIXIIIIXIIYIIIIII",
+      -0.2081773962528423
+    ],
+    [
+      "XIIIIIIIIIIXXIIIIIIIIIIY",
+      -0.1792106045788042
+    ],
+    [
+      "IIXIIIIIIIIXXIIIIIIIIYII",
+      -0.19859704852185775
+    ],
+    [
+      "IIIIIIIXIIXIIXIIYIIIIIII",
+      -0.23333647311669897
+    ],
+    [
+      "IIIIIXIIIIXIIXIIIIYIIIII",
+      -0.19302839018005283
+    ],
+    [
+      "IXIIIIIIIIXIIXIIIIIIIIYI",
+      -0.1730464597833584
+    ],
+    [
+      "IIIIXIIIIXIIIIXIIIIYIIII",
+      -0.18168185584605595
+    ],
+    [
+      "IIIXIIIIIIXIIXIIIIIIYIII",
+      -0.19022012363991278
+    ],
+    [
+      "IIXIIIIIIXIIIIXIIIIIIYII",
+      -0.16333447275289745
+    ],
+    [
+      "IIIIXIIXIIIIIIIIXIIYIIII",
+      0.14343398669137206
+    ],
+    [
+      "IIIIIIXXIIIIIIIIXYIIIIII",
+      0.16991202851674858
+    ],
+    [
+      "IIIIIIIIXXIIIIXYIIIIIIII",
+      0.22526759161790047
+    ],
+    [
+      "IIIXIIIIXIIIIIIXIIIIYIII",
+      -0.15296774360228776
+    ],
+    [
+      "IIIIIIIXXIIIIIIXYIIIIIII",
+      -0.21978061510889024
+    ],
+    [
+      "IIIIIXIIXIIIIIIXIIYIIIII",
+      -0.1798973935462258
+    ],
+    [
+      "XIIIIIIXIIIIIIIIXIIIIIIY",
+      0.13758601318987723
+    ],
+    [
+      "IIXIIIIXIIIIIIIIXIIIIYII",
+      0.15636161186194425
+    ]
+  ],
+  "construction_CPU_seconds": 18.784247999999998,
+  "design": "Published Pauli pool, Ritz-vector commutator and analytical angle. Record a fixed sequence of prefixes for common hardware resource ceilings.",
+  "hf": 16773120,
+  "history": [
+    {
+      "raw_energy": -5.0265757996802956,
+      "rotations": 0,
+      "selected_count": 1,
+      "support": 1
+    },
+    {
+      "raw_energy": -5.034469001637045,
+      "rotations": 1,
+      "selected_count": 2,
+      "support": 2
+    },
+    {
+      "raw_energy": -5.039372074443801,
+      "rotations": 2,
+      "selected_count": 3,
+      "support": 4
+    },
+    {
+      "raw_energy": -5.046326307184995,
+      "rotations": 3,
+      "selected_count": 4,
+      "support": 8
+    },
+    {
+      "raw_energy": -5.052787533522393,
+      "rotations": 4,
+      "selected_count": 6,
+      "support": 16
+    },
+    {
+      "raw_energy": -5.060593263378126,
+      "rotations": 5,
+      "selected_count": 6,
+      "support": 32
+    },
+    {
+      "raw_energy": -5.080581452876056,
+      "rotations": 6,
+      "selected_count": 8,
+      "support": 64
+    },
+    {
+      "raw_energy": -5.092376182008093,
+      "rotations": 7,
+      "selected_count": 9,
+      "support": 128
+    },
+    {
+      "raw_energy": -5.113659117212671,
+      "rotations": 8,
+      "selected_count": 13,
+      "support": 256
+    },
+    {
+      "raw_energy": -5.127834812134032,
+      "rotations": 9,
+      "selected_count": 12,
+      "support": 256
+    },
+    {
+      "raw_energy": -5.154766174258544,
+      "rotations": 10,
+      "selected_count": 17,
+      "support": 256
+    },
+    {
+      "raw_energy": -5.139830543054578,
+      "rotations": 11,
+      "selected_count": 15,
+      "support": 256
+    },
+    {
+      "raw_energy": -5.169307452259262,
+      "rotations": 12,
+      "selected_count": 18,
+      "support": 256
+    },
+    {
+      "raw_energy": -5.182617285080552,
+      "rotations": 13,
+      "selected_count": 20,
+      "support": 256
+    },
+    {
+      "raw_energy": -5.197250205590436,
+      "rotations": 14,
+      "selected_count": 22,
+      "support": 256
+    },
+    {
+      "raw_energy": -5.218265961950283,
+      "rotations": 15,
+      "selected_count": 31,
+      "support": 256
+    },
+    {
+      "raw_energy": -5.2353160503265554,
+      "rotations": 16,
+      "selected_count": 34,
+      "support": 512
+    },
+    {
+      "raw_energy": -5.242190208231558,
+      "rotations": 17,
+      "selected_count": 38,
+      "support": 1024
+    },
+    {
+      "raw_energy": -5.233867014889247,
+      "rotations": 18,
+      "selected_count": 38,
+      "support": 1024
+    },
+    {
+      "raw_energy": -5.252833521172984,
+      "rotations": 19,
+      "selected_count": 43,
+      "support": 2048
+    },
+    {
+      "raw_energy": -5.255865651709034,
+      "rotations": 20,
+      "selected_count": 52,
+      "support": 2048
+    },
+    {
+      "raw_energy": -5.285762989529162,
+      "rotations": 21,
+      "selected_count": 51,
+      "support": 2048
+    },
+    {
+      "raw_energy": -5.268258016604766,
+      "rotations": 22,
+      "selected_count": 54,
+      "support": 2048
+    },
+    {
+      "raw_energy": -5.292446192935842,
+      "rotations": 23,
+      "selected_count": 60,
+      "support": 2048
+    },
+    {
+      "raw_energy": -5.297493393652936,
+      "rotations": 24,
+      "selected_count": 65,
+      "support": 2048
+    },
+    {
+      "raw_energy": -5.27062767205994,
+      "rotations": 25,
+      "selected_count": 72,
+      "support": 2048
+    },
+    {
+      "raw_energy": -5.280725102237455,
+      "rotations": 26,
+      "selected_count": 78,
+      "support": 2048
+    },
+    {
+      "raw_energy": -5.305570079975445,
+      "rotations": 27,
+      "selected_count": 83,
+      "support": 2048
+    },
+    {
+      "raw_energy": -5.259015002379645,
+      "rotations": 28,
+      "selected_count": 79,
+      "support": 2048
+    }
+  ],
+  "max_steps": 28,
+  "r_selection_cap": 128,
+  "seed": 7002,
+  "shots_per_step": 512,
+  "total_pilot_shots": 14848
+}

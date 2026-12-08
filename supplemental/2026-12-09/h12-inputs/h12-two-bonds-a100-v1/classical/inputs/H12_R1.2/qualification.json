@@ -1,0 +1,15 @@
+{
+  "case": "H12_R1.2",
+  "full_reduced_CAS_dimension": 4900,
+  "full_target_FCI_used": false,
+  "independent_CAS_energy_difference_Ha": 7.105427357601002e-15,
+  "independent_CAS_residual": 6.242050328737446e-10,
+  "reduced_CAS_energy_Ha": -6.164658929547813,
+  "reference_before_spin_completion": 144,
+  "reference_dimension": 185,
+  "reference_retained_weight": 0.992936097016451,
+  "scope": "Physical Hamiltonian and reduced CAS reference, not full QRE workflow",
+  "status": "PASSED",
+  "truncated_reference_S2_residual": 4.17889327194825e-10,
+  "wall_seconds": 1.3071179159451276
+}

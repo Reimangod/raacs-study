@@ -1,0 +1,24 @@
+{
+  "baseline_energy_Ha": -109.0763490622457,
+  "candidates": 4096,
+  "discovered_nonzero_candidates": 151755,
+  "protected": 128,
+  "ritz_residual_Ha": 1.0031055346064162e-13,
+  "stages": [
+    {
+      "before_growth_energy_Ha": -108.91405197505176,
+      "new_D": 32,
+      "ritz_residual_Ha": 0.0
+    },
+    {
+      "before_growth_energy_Ha": -109.00289617373257,
+      "new_D": 64,
+      "ritz_residual_Ha": 6.300513907098182e-14
+    },
+    {
+      "before_growth_energy_Ha": -109.03779958985746,
+      "new_D": 128,
+      "ritz_residual_Ha": 7.124377419790189e-11
+    }
+  ]
+}
