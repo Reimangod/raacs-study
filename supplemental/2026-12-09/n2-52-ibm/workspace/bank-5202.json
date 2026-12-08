@@ -1,0 +1,543 @@
+{
+  "bank_size": 4,
+  "best_pilot_bank_energy_Ha_selection_biased": -109.05539792114092,
+  "cached_energy_scope": "fixed Hamiltonian/solver/exact selected basis; no reused quantum evaluation",
+  "ci_cache_hits": 376,
+  "ci_calls": 121,
+  "ci_matvecs": 4311,
+  "completed_depth": 6,
+  "construction_CPU": 121.321191,
+  "construction_CPU_cap": 120.0,
+  "construction_CPU_seconds": 121.057839,
+  "construction_stop_reason": "CONSTRUCTION_CPU_CAP",
+  "decision_count": 7,
+  "exact_singlet_policy_score": true,
+  "members": [
+    {
+      "actions": [
+        {
+          "source": [
+            6,
+            7
+          ],
+          "target": [
+            12,
+            13
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            11,
+            12
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            10,
+            25
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            3,
+            4
+          ],
+          "target": [
+            23,
+            24
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            24,
+            29
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            25,
+            26
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "id": "084c9ec305eaf89615a65791e029719cc363129d823c724dc2ec8a6a647ed637",
+      "resources": {
+        "cnot_count": 76,
+        "cnot_depth": 22,
+        "compiler": {
+          "basis": [
+            "rz",
+            "ry",
+            "rx",
+            "h",
+            "s",
+            "sdg",
+            "x",
+            "cx"
+          ],
+          "coupling": "all-to-all",
+          "optimization_level": 1,
+          "seed": 8137
+        },
+        "native_2q_count": null,
+        "native_2q_depth": null,
+        "native_status": "NOT_CONFIGURED_NO_HARDWARE_TARGET",
+        "parameter_count": 6,
+        "selected_operator_count": 6,
+        "total_depth": 43,
+        "two_qubit_count": 76,
+        "two_qubit_depth": 22
+      },
+      "support": [
+        3945872857497600,
+        3948071847198720,
+        3959891630751744,
+        3962090620452864,
+        3997824781910016,
+        4000023771611136,
+        4025037594034176,
+        4039056367288320,
+        4076989518446592,
+        4223774157176832,
+        4225973146877952,
+        4261707308335104,
+        4263906298036224,
+        4302938893713408,
+        4340872044871680,
+        4368084919910400,
+        4370283909611520,
+        4382103693164544,
+        4384302682865664,
+        4420036844322816,
+        4422235834023936,
+        4447249656446976,
+        4461268429701120,
+        4499201580859392
+      ]
+    },
+    {
+      "actions": [
+        {
+          "source": [
+            6,
+            7
+          ],
+          "target": [
+            12,
+            13
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            11,
+            12
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            10,
+            25
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            3,
+            4
+          ],
+          "target": [
+            23,
+            24
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            24,
+            29
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            2,
+            5
+          ],
+          "target": [
+            10,
+            35
+          ],
+          "theta": -0.39269908169872414
+        }
+      ],
+      "id": "741312a147ad0d2e61c9d313e5e5fe325d3224279a49f6d18df9a6f9cf97a250",
+      "resources": {
+        "cnot_count": 78,
+        "cnot_depth": 22,
+        "compiler": {
+          "basis": [
+            "rz",
+            "ry",
+            "rx",
+            "h",
+            "s",
+            "sdg",
+            "x",
+            "cx"
+          ],
+          "coupling": "all-to-all",
+          "optimization_level": 1,
+          "seed": 8137
+        },
+        "native_2q_count": null,
+        "native_2q_depth": null,
+        "native_status": "NOT_CONFIGURED_NO_HARDWARE_TARGET",
+        "parameter_count": 6,
+        "selected_operator_count": 6,
+        "total_depth": 43,
+        "two_qubit_count": 78,
+        "two_qubit_depth": 22
+      },
+      "support": [
+        3393917919756288,
+        3407936693010432,
+        3445869844168704,
+        3671819219435520,
+        3709752370593792,
+        3816129982169088,
+        3830148755423232,
+        3868081906581504,
+        3948071847198720,
+        3962090620452864,
+        4000023771611136,
+        4025037594034176,
+        4039056367288320,
+        4076989518446592,
+        4225973146877952,
+        4263906298036224,
+        4302938893713408,
+        4340872044871680,
+        4370283909611520,
+        4384302682865664,
+        4422235834023936,
+        4447249656446976,
+        4461268429701120,
+        4499201580859392
+      ]
+    },
+    {
+      "actions": [
+        {
+          "source": [
+            6,
+            7
+          ],
+          "target": [
+            12,
+            13
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            11,
+            12
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            10,
+            25
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            3,
+            4
+          ],
+          "target": [
+            23,
+            24
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            7
+          ],
+          "target": [
+            12,
+            29
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            11,
+            24
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "id": "8579285a456c92a36760562af62701dd6a5f51b202c818d2387cf089649e4ff4",
+      "resources": {
+        "cnot_count": 78,
+        "cnot_depth": 33,
+        "compiler": {
+          "basis": [
+            "rz",
+            "ry",
+            "rx",
+            "h",
+            "s",
+            "sdg",
+            "x",
+            "cx"
+          ],
+          "coupling": "all-to-all",
+          "optimization_level": 1,
+          "seed": 8137
+        },
+        "native_2q_count": null,
+        "native_2q_depth": null,
+        "native_status": "NOT_CONFIGURED_NO_HARDWARE_TARGET",
+        "parameter_count": 6,
+        "selected_operator_count": 6,
+        "total_depth": 64,
+        "two_qubit_count": 78,
+        "two_qubit_depth": 33
+      },
+      "support": [
+        3947796973486080,
+        3948071847198720,
+        3962090620452864,
+        4000023771611136,
+        4024762720321536,
+        4025037594034176,
+        4039056367288320,
+        4076989518446592,
+        4106126509473792,
+        4183092256309248,
+        4225973146877952,
+        4226248020590592,
+        4278199945003008,
+        4302938893713408,
+        4303213767426048,
+        4355165691838464,
+        4370009035898880,
+        4370283909611520,
+        4384302682865664,
+        4422235834023936,
+        4446974782734336,
+        4447249656446976,
+        4461268429701120,
+        4499201580859392
+      ]
+    },
+    {
+      "actions": [
+        {
+          "source": [
+            6,
+            7
+          ],
+          "target": [
+            12,
+            13
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            11,
+            12
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            10,
+            25
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            3,
+            4
+          ],
+          "target": [
+            23,
+            24
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            0,
+            7
+          ],
+          "target": [
+            13,
+            14
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            25,
+            26
+          ],
+          "theta": -0.7853981633974483
+        }
+      ],
+      "id": "e52071773a7cb47be819a6710b5a1487124d5a61bd8744d0599caf93c50dbe46",
+      "resources": {
+        "cnot_count": 76,
+        "cnot_depth": 22,
+        "compiler": {
+          "basis": [
+            "rz",
+            "ry",
+            "rx",
+            "h",
+            "s",
+            "sdg",
+            "x",
+            "cx"
+          ],
+          "coupling": "all-to-all",
+          "optimization_level": 1,
+          "seed": 8137
+        },
+        "native_2q_count": null,
+        "native_2q_depth": null,
+        "native_status": "NOT_CONFIGURED_NO_HARDWARE_TARGET",
+        "parameter_count": 6,
+        "selected_operator_count": 6,
+        "total_depth": 43,
+        "two_qubit_count": 76,
+        "two_qubit_depth": 22
+      },
+      "support": [
+        1690911947882496,
+        1693110937583616,
+        1728845099040768,
+        1731044088741888,
+        1770076684419072,
+        1808009835577344,
+        2113124010295296,
+        2115322999996416,
+        2151057161453568,
+        2153256151154688,
+        2192288746831872,
+        2230221897990144,
+        3945872857497600,
+        3948071847198720,
+        3959891630751744,
+        3962090620452864,
+        3997824781910016,
+        4000023771611136,
+        4025037594034176,
+        4039056367288320,
+        4076989518446592,
+        4368084919910400,
+        4370283909611520,
+        4382103693164544,
+        4384302682865664,
+        4420036844322816,
+        4422235834023936,
+        4447249656446976,
+        4461268429701120,
+        4499201580859392
+      ]
+    }
+  ],
+  "meta": {
+    "case": "N2-cc-pVDZ-10e26o-1.2",
+    "core_energy": -78.44152297176902,
+    "hf_energy_Ha": -108.91405197505186,
+    "hf_id": 4499201580859392,
+    "n_qubits": 52,
+    "nalpha": 5,
+    "nbeta": 5,
+    "norb": 26,
+    "problem_id": "786394126b6990cd5f34f4719bbcd11f78b070ab0332462e76f43b790ea98a85"
+  },
+  "molecule_label_used": false,
+  "named_H_requests": 2715093,
+  "pilot_model_shots": 10976,
+  "proposal_calls": 7,
+  "raw_observed_archive_unique": 93,
+  "reference_information_used": false,
+  "seed": 5202,
+  "spin_score_distinct_basis_solves": 114,
+  "spin_score_matvec_calls": 4311,
+  "spin_score_max_selected_dimension": 1296,
+  "spin_score_min_singlet_dimension": 1,
+  "spin_score_same_basis_cache_hits": 376,
+  "temporary_non_improving_paths_allowed": true
+}

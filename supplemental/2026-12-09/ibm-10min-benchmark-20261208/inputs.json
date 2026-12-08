@@ -1,0 +1,30 @@
+{
+  "n2_6-31g_10e16o_d-1.20000": {
+    "sha256": "b69176c16e80169c6f01eeee28e78513c916f512ff9e83858f8e0056ffe28b89",
+    "url": "https://raw.githubusercontent.com/kevinsung/lucj/b52bca05650e60d890b06ac0a3b6d167303d0a90/molecules-catalog/data/molecular_data/n2_6-31g_10e16o_d-1.20000.json.xz",
+    "meta": {
+      "core_energy": -78.4355900070619,
+      "norb": 16,
+      "hf_energy": -108.83577420992889,
+      "mp2_energy": null,
+      "ccsd_energy": -109.08528586025265,
+      "cisd_energy": -109.06525835233032,
+      "sci_energy": -109.09763252841877,
+      "fci_energy": -109.09813082003288
+    }
+  },
+  "n2_cc-pvdz_10e26o_d-1.20000": {
+    "sha256": "1f071ca765ceae7b1c0cb5ff5333c0ebc10aa71b020d2a32987c926e31059c0e",
+    "url": "https://raw.githubusercontent.com/kevinsung/lucj/b52bca05650e60d890b06ac0a3b6d167303d0a90/molecules-catalog/data/molecular_data/n2_cc-pvdz_10e26o_d-1.20000.json.xz",
+    "meta": {
+      "core_energy": -78.44152297176902,
+      "norb": 26,
+      "hf_energy": -108.91405197505186,
+      "mp2_energy": null,
+      "ccsd_energy": -109.24705749528528,
+      "cisd_energy": -109.22116134125567,
+      "sci_energy": -109.26475398849067,
+      "fci_energy": null
+    }
+  }
+}

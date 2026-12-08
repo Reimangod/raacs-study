@@ -1,0 +1,1007 @@
+{
+  "elapsed_seconds": 343.14505314826965,
+  "failed": 0,
+  "records": [
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R1.5__120100.log",
+      "screen_r": 16,
+      "seed": 120100,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R1.5__120100.log",
+      "screen_r": 3,
+      "seed": 120100,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R1.5__120100.log",
+      "screen_r": 5,
+      "seed": 120100,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R1.5__120100.log",
+      "screen_r": 4,
+      "seed": 120100,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R1.5__120101.log",
+      "screen_r": 16,
+      "seed": 120101,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R1.5__120101.log",
+      "screen_r": 3,
+      "seed": 120101,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R1.5__120101.log",
+      "screen_r": 4,
+      "seed": 120101,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R1.5__120101.log",
+      "screen_r": 5,
+      "seed": 120101,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R1.5__120102.log",
+      "screen_r": 16,
+      "seed": 120102,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R1.5__120102.log",
+      "screen_r": 3,
+      "seed": 120102,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R1.5__120102.log",
+      "screen_r": 4,
+      "seed": 120102,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R1.5__120102.log",
+      "screen_r": 5,
+      "seed": 120102,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R1.5__120103.log",
+      "screen_r": 16,
+      "seed": 120103,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R1.5__120103.log",
+      "screen_r": 3,
+      "seed": 120103,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R1.5__120103.log",
+      "screen_r": 4,
+      "seed": 120103,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R1.5__120103.log",
+      "screen_r": 5,
+      "seed": 120103,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R1.5__120104.log",
+      "screen_r": 16,
+      "seed": 120104,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R1.5__120104.log",
+      "screen_r": 3,
+      "seed": 120104,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R1.5__120104.log",
+      "screen_r": 4,
+      "seed": 120104,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R1.5__120104.log",
+      "screen_r": 5,
+      "seed": 120104,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R1.5__120105.log",
+      "screen_r": 16,
+      "seed": 120105,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R1.5__120105.log",
+      "screen_r": 3,
+      "seed": 120105,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R1.5__120105.log",
+      "screen_r": 4,
+      "seed": 120105,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R1.5__120105.log",
+      "screen_r": 5,
+      "seed": 120105,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R1.5__120106.log",
+      "screen_r": 16,
+      "seed": 120106,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R1.5__120106.log",
+      "screen_r": 3,
+      "seed": 120106,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R1.5__120106.log",
+      "screen_r": 4,
+      "seed": 120106,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R1.5__120106.log",
+      "screen_r": 5,
+      "seed": 120106,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R1.5__120107.log",
+      "screen_r": 16,
+      "seed": 120107,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R1.5__120107.log",
+      "screen_r": 3,
+      "seed": 120107,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R1.5__120107.log",
+      "screen_r": 4,
+      "seed": 120107,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R1.5__120107.log",
+      "screen_r": 5,
+      "seed": 120107,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R1.5__120108.log",
+      "screen_r": 16,
+      "seed": 120108,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R1.5__120108.log",
+      "screen_r": 3,
+      "seed": 120108,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R1.5__120108.log",
+      "screen_r": 4,
+      "seed": 120108,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R1.5__120108.log",
+      "screen_r": 5,
+      "seed": 120108,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R1.5__120109.log",
+      "screen_r": 16,
+      "seed": 120109,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R1.5__120109.log",
+      "screen_r": 3,
+      "seed": 120109,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R1.5__120109.log",
+      "screen_r": 4,
+      "seed": 120109,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R1.5",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R1.5__120109.log",
+      "screen_r": 5,
+      "seed": 120109,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R3.0__120100.log",
+      "screen_r": 16,
+      "seed": 120100,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R3.0__120100.log",
+      "screen_r": 3,
+      "seed": 120100,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R3.0__120100.log",
+      "screen_r": 4,
+      "seed": 120100,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R3.0__120100.log",
+      "screen_r": 5,
+      "seed": 120100,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R3.0__120101.log",
+      "screen_r": 16,
+      "seed": 120101,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R3.0__120101.log",
+      "screen_r": 3,
+      "seed": 120101,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R3.0__120101.log",
+      "screen_r": 4,
+      "seed": 120101,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R3.0__120101.log",
+      "screen_r": 5,
+      "seed": 120101,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R3.0__120102.log",
+      "screen_r": 16,
+      "seed": 120102,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R3.0__120102.log",
+      "screen_r": 3,
+      "seed": 120102,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R3.0__120102.log",
+      "screen_r": 4,
+      "seed": 120102,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R3.0__120102.log",
+      "screen_r": 5,
+      "seed": 120102,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R3.0__120103.log",
+      "screen_r": 16,
+      "seed": 120103,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R3.0__120103.log",
+      "screen_r": 3,
+      "seed": 120103,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R3.0__120103.log",
+      "screen_r": 4,
+      "seed": 120103,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R3.0__120103.log",
+      "screen_r": 5,
+      "seed": 120103,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R3.0__120104.log",
+      "screen_r": 16,
+      "seed": 120104,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R3.0__120104.log",
+      "screen_r": 3,
+      "seed": 120104,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R3.0__120104.log",
+      "screen_r": 4,
+      "seed": 120104,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R3.0__120104.log",
+      "screen_r": 5,
+      "seed": 120104,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R3.0__120105.log",
+      "screen_r": 16,
+      "seed": 120105,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R3.0__120105.log",
+      "screen_r": 3,
+      "seed": 120105,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R3.0__120105.log",
+      "screen_r": 4,
+      "seed": 120105,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R3.0__120105.log",
+      "screen_r": 5,
+      "seed": 120105,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R3.0__120106.log",
+      "screen_r": 16,
+      "seed": 120106,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R3.0__120106.log",
+      "screen_r": 3,
+      "seed": 120106,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R3.0__120106.log",
+      "screen_r": 4,
+      "seed": 120106,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R3.0__120106.log",
+      "screen_r": 5,
+      "seed": 120106,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R3.0__120107.log",
+      "screen_r": 16,
+      "seed": 120107,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R3.0__120107.log",
+      "screen_r": 3,
+      "seed": 120107,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R3.0__120107.log",
+      "screen_r": 4,
+      "seed": 120107,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R3.0__120107.log",
+      "screen_r": 5,
+      "seed": 120107,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R3.0__120108.log",
+      "screen_r": 16,
+      "seed": 120108,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R3.0__120108.log",
+      "screen_r": 3,
+      "seed": 120108,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R3.0__120108.log",
+      "screen_r": 4,
+      "seed": 120108,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R3.0__120108.log",
+      "screen_r": 5,
+      "seed": 120108,
+      "variant": "phase1-aligned-R5"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3,
+        4,
+        5
+      ],
+      "joint_r": 64,
+      "log": "phase1-logs/phase1-native__LiH_R3.0__120109.log",
+      "screen_r": 16,
+      "seed": 120109,
+      "variant": "phase1-native"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        3
+      ],
+      "joint_r": 3,
+      "log": "phase1-logs/phase1-aligned-R3__LiH_R3.0__120109.log",
+      "screen_r": 3,
+      "seed": 120109,
+      "variant": "phase1-aligned-R3"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        4
+      ],
+      "joint_r": 4,
+      "log": "phase1-logs/phase1-aligned-R4__LiH_R3.0__120109.log",
+      "screen_r": 4,
+      "seed": 120109,
+      "variant": "phase1-aligned-R4"
+    },
+    {
+      "case": "LiH_R3.0",
+      "exit_code": 0,
+      "final_r": [
+        5
+      ],
+      "joint_r": 5,
+      "log": "phase1-logs/phase1-aligned-R5__LiH_R3.0__120109.log",
+      "screen_r": 5,
+      "seed": 120109,
+      "variant": "phase1-aligned-R5"
+    }
+  ],
+  "total": 80
+}

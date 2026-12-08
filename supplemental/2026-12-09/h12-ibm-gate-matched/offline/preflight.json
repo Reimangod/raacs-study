@@ -1,0 +1,5067 @@
+{
+  "backend": "offline FakeFez coupling map",
+  "caps": [
+    438,
+    205
+  ],
+  "description": "Shared per-circuit native 2q count and depth limits apply to RAACS and ADAPT. Folded RAACS is a separate noise control.",
+  "entries": [
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 0,
+      "gate_count": 0,
+      "logical_parameters": [],
+      "member": 0,
+      "method": "hf",
+      "seed": 7000,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 136,
+      "gate_count": 336,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            15,
+            18
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 1,
+      "method": "raacs",
+      "seed": 7000,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 261,
+      "gate_count": 672,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            15,
+            18
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 1,
+      "method": "fold",
+      "seed": 7000,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 164,
+      "gate_count": 342,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": -0.7853981633974483
+        }
+      ],
+      "member": 2,
+      "method": "raacs",
+      "seed": 7000,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 138,
+      "gate_count": 336,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            0,
+            1
+          ],
+          "target": [
+            22,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 0,
+      "method": "raacs",
+      "seed": 7000,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 265,
+      "gate_count": 672,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            0,
+            1
+          ],
+          "target": [
+            22,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 0,
+      "method": "fold",
+      "seed": 7000,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 261,
+      "gate_count": 672,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            15,
+            18
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 3,
+      "method": "fold",
+      "seed": 7000,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 289,
+      "gate_count": 684,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": -0.7853981633974483
+        }
+      ],
+      "member": 2,
+      "method": "fold",
+      "seed": 7000,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 201,
+      "gate_count": 423,
+      "logical_parameters": [
+        [
+          "IIIIIIIIXXIIIIXYIIIIIIII",
+          0.13219838802814332
+        ],
+        [
+          "IIIIIIXXIIIIIIIIXYIIIIII",
+          0.08830966738347705
+        ],
+        [
+          "IIIIIIXIIXIIIIXIIYIIIIII",
+          -0.11192613428562088
+        ],
+        [
+          "IIXIIIIIIXIIIIXIIIIIIYII",
+          -0.09293766471848806
+        ],
+        [
+          "IIIIXIIIIXIIIIXIIIIYIIII",
+          -0.11221583015378059
+        ],
+        [
+          "IIIIIIIIIXXIIXYIIIIIIIII",
+          0.2349464571599751
+        ],
+        [
+          "XIIIIIIIIXIIIIXIIIIIIIIY",
+          -0.12616212698849202
+        ],
+        [
+          "IIIIIIIIIIXXXYIIIIIIIIII",
+          0.3297158442082285
+        ],
+        [
+          "IIIIIIIIXIIXXIIYIIIIIIII",
+          0.2576594321029954
+        ],
+        [
+          "IIIIIIXIIIIXXIIIIYIIIIII",
+          -0.2321703137860031
+        ],
+        [
+          "IIIIXIIIIIIXXIIIIIIYIIII",
+          -0.20482769351634952
+        ],
+        [
+          "IIXIIIIIIIIXXIIIIIIIIYII",
+          -0.2012967090135161
+        ],
+        [
+          "IIIIIIIXIIXIIXIIYIIIIIII",
+          -0.23326481511636202
+        ],
+        [
+          "IIIIIIIXXIIIIIIXYIIIIIII",
+          -0.19717944055098507
+        ]
+      ],
+      "member": 0,
+      "method": "adapt",
+      "seed": 7000,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 136,
+      "gate_count": 336,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            15,
+            18
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 3,
+      "method": "raacs",
+      "seed": 7000,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 199,
+      "gate_count": 385,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 2,
+      "method": "raacs",
+      "seed": 7001,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 174,
+      "gate_count": 386,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            15,
+            18
+          ],
+          "theta": -0.39269908169872414
+        }
+      ],
+      "member": 1,
+      "method": "raacs",
+      "seed": 7001,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 354,
+      "gate_count": 732,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            11
+          ],
+          "target": [
+            12,
+            21
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            0,
+            1
+          ],
+          "target": [
+            22,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 3,
+      "method": "fold",
+      "seed": 7001,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 195,
+      "gate_count": 432,
+      "logical_parameters": [
+        [
+          "IIIIIIIIXXIIIIXYIIIIIIII",
+          0.13219838802814332
+        ],
+        [
+          "IIIIIIXXIIIIIIIIXYIIIIII",
+          0.08830966738347705
+        ],
+        [
+          "IIIIIIXIIXIIIIXIIYIIIIII",
+          -0.11192613428562088
+        ],
+        [
+          "IIXIIIIIIXIIIIXIIIIIIYII",
+          -0.09348007785898255
+        ],
+        [
+          "IIIIXIIIIXIIIIXIIIIYIIII",
+          -0.1122158301537807
+        ],
+        [
+          "IIIIIIIIIXXIIXYIIIIIIIII",
+          0.23494645715997567
+        ],
+        [
+          "XIIIIIIIIXIIIIXIIIIIIIIY",
+          -0.12506882452767246
+        ],
+        [
+          "IIIIIIIIIIXXXYIIIIIIIIII",
+          0.3297158442082294
+        ],
+        [
+          "IIIIIXIIIIXIIXIIIIYIIIII",
+          -0.1767113891156153
+        ],
+        [
+          "IIIIIIIXIIXIIXIIYIIIIIII",
+          -0.22920155879943963
+        ],
+        [
+          "IXIIIIIIIIXIIXIIIIIIIIYI",
+          -0.16191630638363314
+        ],
+        [
+          "IIIXIIIIIIXIIXIIIIIIYIII",
+          -0.18190650979128792
+        ],
+        [
+          "IIIIIIIIXIIXXIIYIIIIIIII",
+          0.2880502126038396
+        ]
+      ],
+      "member": 0,
+      "method": "adapt",
+      "seed": 7001,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 372,
+      "gate_count": 772,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            15,
+            18
+          ],
+          "theta": -0.39269908169872414
+        }
+      ],
+      "member": 1,
+      "method": "fold",
+      "seed": 7001,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 0,
+      "gate_count": 0,
+      "logical_parameters": [],
+      "member": 0,
+      "method": "hf",
+      "seed": 7001,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 389,
+      "gate_count": 769,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 2,
+      "method": "fold",
+      "seed": 7001,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 199,
+      "gate_count": 385,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": -0.39269908169872414
+        }
+      ],
+      "member": 0,
+      "method": "raacs",
+      "seed": 7001,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 164,
+      "gate_count": 366,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            11
+          ],
+          "target": [
+            12,
+            21
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            0,
+            1
+          ],
+          "target": [
+            22,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 3,
+      "method": "raacs",
+      "seed": 7001,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 389,
+      "gate_count": 769,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": -0.39269908169872414
+        }
+      ],
+      "member": 0,
+      "method": "fold",
+      "seed": 7001,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 437,
+      "gate_count": 849,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            18,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            0,
+            1
+          ],
+          "target": [
+            22,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            15,
+            18
+          ],
+          "theta": -0.39269908169872414
+        }
+      ],
+      "member": 0,
+      "method": "fold",
+      "seed": 7002,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 330,
+      "gate_count": 757,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            18,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 3,
+      "method": "fold",
+      "seed": 7002,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 162,
+      "gate_count": 379,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            18,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 3,
+      "method": "raacs",
+      "seed": 7002,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 198,
+      "gate_count": 425,
+      "logical_parameters": [
+        [
+          "IIIIIIIIXXIIIIXYIIIIIIII",
+          0.13219838802814332
+        ],
+        [
+          "IIIIIIXXIIIIIIIIXYIIIIII",
+          0.08830966738347705
+        ],
+        [
+          "IIIIIIXIIXIIIIXIIYIIIIII",
+          -0.11192613428562088
+        ],
+        [
+          "IIXIIIIIIXIIIIXIIIIIIYII",
+          -0.09293766471848809
+        ],
+        [
+          "IIIIXIIIIXIIIIXIIIIYIIII",
+          -0.1129448009292848
+        ],
+        [
+          "IIIIIIIIIXXIIXYIIIIIIIII",
+          0.23494645715997617
+        ],
+        [
+          "XIIIIIIIIXIIIIXIIIIIIIIY",
+          -0.12556166634060056
+        ],
+        [
+          "IIIIIIIIIIXXXYIIIIIIIIII",
+          0.3323832214359949
+        ],
+        [
+          "IIIIIIIIXIIXXIIYIIIIIIII",
+          0.2637115175298696
+        ],
+        [
+          "IIIIIIXIIIIXXIIIIYIIIIII",
+          -0.2234734005180075
+        ],
+        [
+          "IIIIXIIIIIIXXIIIIIIYIIII",
+          -0.20111415190537166
+        ],
+        [
+          "IIIIIIXIIXIIIIXIIYIIIIII",
+          -0.2081773962528423
+        ],
+        [
+          "XIIIIIIIIIIXXIIIIIIIIIIY",
+          -0.1792106045788042
+        ],
+        [
+          "IIXIIIIIIIIXXIIIIIIIIYII",
+          -0.19859704852185775
+        ]
+      ],
+      "member": 0,
+      "method": "adapt",
+      "seed": 7002,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 351,
+      "gate_count": 817,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            18,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            15,
+            18
+          ],
+          "theta": -0.7853981633974483
+        }
+      ],
+      "member": 1,
+      "method": "fold",
+      "seed": 7002,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 0,
+      "gate_count": 0,
+      "logical_parameters": [],
+      "member": 0,
+      "method": "hf",
+      "seed": 7002,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 200,
+      "gate_count": 418,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            18,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 2,
+      "method": "raacs",
+      "seed": 7002,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 378,
+      "gate_count": 836,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            18,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 2,
+      "method": "fold",
+      "seed": 7002,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 187,
+      "gate_count": 409,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            18,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            15,
+            18
+          ],
+          "theta": -0.7853981633974483
+        }
+      ],
+      "member": 1,
+      "method": "raacs",
+      "seed": 7002,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 205,
+      "gate_count": 425,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            18,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            0,
+            1
+          ],
+          "target": [
+            22,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            8
+          ],
+          "target": [
+            15,
+            18
+          ],
+          "theta": -0.39269908169872414
+        }
+      ],
+      "member": 0,
+      "method": "raacs",
+      "seed": 7002,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 140,
+      "gate_count": 330,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            11
+          ],
+          "target": [
+            12,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 2,
+      "method": "raacs",
+      "seed": 7003,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 199,
+      "gate_count": 421,
+      "logical_parameters": [
+        [
+          "IIIIIIIIXXIIIIXYIIIIIIII",
+          0.13219838802814332
+        ],
+        [
+          "IIIIIIXXIIIIIIIIXYIIIIII",
+          0.08830966738347705
+        ],
+        [
+          "IIIIIIXIIXIIIIXIIYIIIIII",
+          -0.11192613428562088
+        ],
+        [
+          "IIXIIIIIIXIIIIXIIIIIIYII",
+          -0.09293766471848809
+        ],
+        [
+          "IIIIXIIIIXIIIIXIIIIYIIII",
+          -0.11221583015378091
+        ],
+        [
+          "IIIIIIXIIXIIIIXIIYIIIIII",
+          -0.1360087820234562
+        ],
+        [
+          "IIIIIIIIIXXIIXYIIIIIIIII",
+          0.2349464571599749
+        ],
+        [
+          "XIIIIIIIIXIIIIXIIIIIIIIY",
+          -0.12463734370740316
+        ],
+        [
+          "IIIIIIIIIIXXXYIIIIIIIIII",
+          0.3297158442082317
+        ],
+        [
+          "IIIIIIIIXIIXXIIYIIIIIIII",
+          0.2658343325649808
+        ],
+        [
+          "IIIIXIIIIIIXXIIIIIIYIIII",
+          -0.1827870004009937
+        ],
+        [
+          "IIXIIIIIIIIXXIIIIIIIIYII",
+          -0.17637693959039913
+        ],
+        [
+          "IIIIIIXIIIIXXIIIIYIIIIII",
+          -0.27203699422541494
+        ],
+        [
+          "XIIIIIIIIIIXXIIIIIIIIIIY",
+          -0.19695509190245886
+        ]
+      ],
+      "member": 0,
+      "method": "adapt",
+      "seed": 7003,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 160,
+      "gate_count": 325,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            11
+          ],
+          "target": [
+            12,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 3,
+      "method": "raacs",
+      "seed": 7003,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 298,
+      "gate_count": 664,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            11
+          ],
+          "target": [
+            12,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 0,
+      "method": "fold",
+      "seed": 7003,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 138,
+      "gate_count": 332,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            11
+          ],
+          "target": [
+            12,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 0,
+      "method": "raacs",
+      "seed": 7003,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 296,
+      "gate_count": 649,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            11
+          ],
+          "target": [
+            12,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 3,
+      "method": "fold",
+      "seed": 7003,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 165,
+      "gate_count": 361,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 1,
+      "method": "raacs",
+      "seed": 7003,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 0,
+      "gate_count": 0,
+      "logical_parameters": [],
+      "member": 0,
+      "method": "hf",
+      "seed": 7003,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 295,
+      "gate_count": 721,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 1,
+      "method": "fold",
+      "seed": 7003,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 282,
+      "gate_count": 660,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            11
+          ],
+          "target": [
+            12,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 2,
+      "method": "fold",
+      "seed": 7003,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 145,
+      "gate_count": 371,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            6
+          ],
+          "target": [
+            17,
+            18
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            9
+          ],
+          "target": [
+            14,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            1,
+            8
+          ],
+          "target": [
+            15,
+            22
+          ],
+          "theta": -0.39269908169872414
+        }
+      ],
+      "member": 2,
+      "method": "raacs",
+      "seed": 7004,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 173,
+      "gate_count": 386,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            6
+          ],
+          "target": [
+            17,
+            18
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            9
+          ],
+          "target": [
+            14,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": -0.7853981633974483
+        }
+      ],
+      "member": 3,
+      "method": "raacs",
+      "seed": 7004,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 0,
+      "gate_count": 0,
+      "logical_parameters": [],
+      "member": 0,
+      "method": "hf",
+      "seed": 7004,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 174,
+      "gate_count": 399,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 0,
+      "method": "raacs",
+      "seed": 7004,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 273,
+      "gate_count": 741,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            6
+          ],
+          "target": [
+            17,
+            18
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            9
+          ],
+          "target": [
+            14,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            1,
+            8
+          ],
+          "target": [
+            15,
+            22
+          ],
+          "theta": -0.39269908169872414
+        }
+      ],
+      "member": 2,
+      "method": "fold",
+      "seed": 7004,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 199,
+      "gate_count": 438,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            18,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            1,
+            8
+          ],
+          "target": [
+            15,
+            22
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 1,
+      "method": "raacs",
+      "seed": 7004,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 322,
+      "gate_count": 797,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 0,
+      "method": "fold",
+      "seed": 7004,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 308,
+      "gate_count": 772,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            6
+          ],
+          "target": [
+            17,
+            18
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            9
+          ],
+          "target": [
+            14,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": -0.7853981633974483
+        }
+      ],
+      "member": 3,
+      "method": "fold",
+      "seed": 7004,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 371,
+      "gate_count": 876,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            11
+          ],
+          "target": [
+            12,
+            17
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            1,
+            10
+          ],
+          "target": [
+            13,
+            22
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            18,
+            19
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            6,
+            9
+          ],
+          "target": [
+            14,
+            17
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            1,
+            8
+          ],
+          "target": [
+            15,
+            22
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 1,
+      "method": "fold",
+      "seed": 7004,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 192,
+      "gate_count": 417,
+      "logical_parameters": [
+        [
+          "IIIIIIIIXXIIIIXYIIIIIIII",
+          0.13219838802814332
+        ],
+        [
+          "IIIIIIXXIIIIIIIIXYIIIIII",
+          0.08830966738347705
+        ],
+        [
+          "IIIIIIXIIXIIIIXIIYIIIIII",
+          -0.11192613428562088
+        ],
+        [
+          "IIXIIIIIIXIIIIXIIIIIIYII",
+          -0.09293766471848809
+        ],
+        [
+          "IIIIXIIIIXIIIIXIIIIYIIII",
+          -0.11221583015378082
+        ],
+        [
+          "IIIIIIIIIXXIIXYIIIIIIIII",
+          0.23549267244851418
+        ],
+        [
+          "XIIIIIIIIXIIIIXIIIIIIIIY",
+          -0.12463734370740404
+        ],
+        [
+          "IIIIIIIIIIXXXYIIIIIIIIII",
+          0.3298860443887589
+        ],
+        [
+          "IIIIIIIXIIXIIXIIYIIIIIII",
+          -0.20669646916235498
+        ],
+        [
+          "IIIIIIXIIIIXXIIIIYIIIIII",
+          -0.21001155934348925
+        ],
+        [
+          "XIIIIIIIIIIXXIIIIIIIIIIY",
+          -0.16189957633087002
+        ],
+        [
+          "IIIIIIIIXIIXXIIYIIIIIIII",
+          0.3025191404125466
+        ],
+        [
+          "IIXIIIIIIIIXXIIIIIIIIYII",
+          -0.1895879652165237
+        ]
+      ],
+      "member": 0,
+      "method": "adapt",
+      "seed": 7004,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 189,
+      "gate_count": 426,
+      "logical_parameters": [
+        [
+          "IIIIIIIIXXIIIIXYIIIIIIII",
+          0.13219838802814332
+        ],
+        [
+          "IIIIIIXXIIIIIIIIXYIIIIII",
+          0.08830966738347705
+        ],
+        [
+          "IIIIIIXIIXIIIIXIIYIIIIII",
+          -0.11192613428562088
+        ],
+        [
+          "IIXIIIIIIXIIIIXIIIIIIYII",
+          -0.09293766471848819
+        ],
+        [
+          "IIIIXIIIIXIIIIXIIIIYIIII",
+          -0.11221583015378093
+        ],
+        [
+          "IIIIIIIIIXXIIXYIIIIIIIII",
+          0.2349464571599751
+        ],
+        [
+          "XIIIIIIIIXIIIIXIIIIIIIIY",
+          -0.1255616663405999
+        ],
+        [
+          "IIIIIIIIIIXXXYIIIIIIIIII",
+          0.32971584420822747
+        ],
+        [
+          "IIIIIIIXIIXIIXIIYIIIIIII",
+          -0.2006847310876082
+        ],
+        [
+          "IIIIIXIIIIXIIXIIIIYIIIII",
+          -0.1832066310211941
+        ],
+        [
+          "IXIIIIIIIIXIIXIIIIIIIIYI",
+          -0.16062011653276595
+        ],
+        [
+          "IIIXIIIIIIXIIXIIIIIIYIII",
+          -0.18652423876510493
+        ],
+        [
+          "IIIIIIIXXIIIIIIXYIIIIIII",
+          -0.18236151252919544
+        ]
+      ],
+      "member": 0,
+      "method": "adapt",
+      "seed": 7005,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 199,
+      "gate_count": 385,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 0,
+      "method": "raacs",
+      "seed": 7005,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 0,
+      "gate_count": 0,
+      "logical_parameters": [],
+      "member": 0,
+      "method": "hf",
+      "seed": 7005,
+      "shots": 16384
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 171,
+      "gate_count": 369,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            11
+          ],
+          "target": [
+            12,
+            21
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            5,
+            6
+          ],
+          "target": [
+            17,
+            18
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 1,
+      "method": "raacs",
+      "seed": 7005,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 389,
+      "gate_count": 769,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            7
+          ],
+          "target": [
+            16,
+            19
+          ],
+          "theta": 0.7853981633974483
+        }
+      ],
+      "member": 0,
+      "method": "fold",
+      "seed": 7005,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 323,
+      "gate_count": 721,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            6
+          ],
+          "target": [
+            17,
+            18
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 2,
+      "method": "fold",
+      "seed": 7005,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 367,
+      "gate_count": 773,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            1
+          ],
+          "target": [
+            22,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 3,
+      "method": "fold",
+      "seed": 7005,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 180,
+      "gate_count": 387,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            9
+          ],
+          "target": [
+            14,
+            19
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            1
+          ],
+          "target": [
+            22,
+            23
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 3,
+      "method": "raacs",
+      "seed": 7005,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 325,
+      "gate_count": 737,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            11
+          ],
+          "target": [
+            12,
+            21
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            5,
+            6
+          ],
+          "target": [
+            17,
+            18
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            2,
+            3
+          ],
+          "target": [
+            20,
+            21
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 1,
+      "method": "fold",
+      "seed": 7005,
+      "shots": 4096
+    },
+    {
+      "assumed_or_computed_circuit_seconds": 0.0001,
+      "depth": 165,
+      "gate_count": 361,
+      "logical_parameters": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            14,
+            15
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            7,
+            10
+          ],
+          "target": [
+            13,
+            16
+          ],
+          "theta": 0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            11
+          ],
+          "target": [
+            12,
+            23
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            10
+          ],
+          "target": [
+            13,
+            20
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            7,
+            8
+          ],
+          "target": [
+            15,
+            16
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            5,
+            6
+          ],
+          "target": [
+            17,
+            18
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            8
+          ],
+          "target": [
+            15,
+            20
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            0,
+            9
+          ],
+          "target": [
+            14,
+            23
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "member": 2,
+      "method": "raacs",
+      "seed": 7005,
+      "shots": 4096
+    }
+  ],
+  "estimated_usage_seconds": 257.6256000000002,
+  "live_backend_used": false,
+  "overhead_assumption": "2 seconds for every PUB, before live dry-run",
+  "physical_initial_layout": [
+    78,
+    69,
+    89,
+    68,
+    70,
+    88,
+    90,
+    67,
+    71,
+    87,
+    91,
+    57,
+    66,
+    58,
+    72,
+    86,
+    97,
+    92,
+    98,
+    47,
+    65,
+    51,
+    73,
+    85
+  ],
+  "rep_delay_seconds": 0.00025,
+  "shots": 393216
+}

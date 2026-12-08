@@ -1,0 +1,9 @@
+case,K,quota,joint_minus_independent_mean_mHa,bootstrap95_low_mHa,bootstrap95_high_mHa,inference
+BeH2_R2.5,2,free,-0.9328119257553169,-2.332029814386871,-3.552713678800501e-13,unpaired exploratory percentile bootstrap; no multiplicity correction; no molecular generalization
+BeH2_R2.5,4,free,-10.160181834039506,-12.835296177454047,-6.162952279971812,unpaired exploratory percentile bootstrap; no multiplicity correction; no molecular generalization
+BeH2_R2.5,2,matched64,-5.369256047631588,-7.183016828726396,-3.36695498798143,unpaired exploratory percentile bootstrap; no multiplicity correction; no molecular generalization
+BeH2_R2.5,4,matched64,-25.61756051060904,-25.61756051060904,-25.61756051060904,unpaired exploratory percentile bootstrap; no multiplicity correction; no molecular generalization
+H6_R2.2,2,free,34.07255260005063,-10.455662295237447,75.98701464355342,unpaired exploratory percentile bootstrap; no multiplicity correction; no molecular generalization
+H6_R2.2,4,free,12.638024103491624,-28.99849361303849,56.56450695905247,unpaired exploratory percentile bootstrap; no multiplicity correction; no molecular generalization
+H6_R2.2,2,matched64,35.22058181306397,-20.36348918771403,87.59376848772526,unpaired exploratory percentile bootstrap; no multiplicity correction; no molecular generalization
+H6_R2.2,4,matched64,-54.1391190070313,-87.4072887247674,-24.97404173036915,unpaired exploratory percentile bootstrap; no multiplicity correction; no molecular generalization

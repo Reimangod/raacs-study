@@ -1,0 +1,469 @@
+{
+  "bank_size": 4,
+  "best_pilot_bank_energy_Ha_selection_biased": -109.05272297979405,
+  "cached_energy_scope": "fixed Hamiltonian/solver/exact selected basis; no reused quantum evaluation",
+  "ci_cache_hits": 342,
+  "ci_calls": 118,
+  "ci_matvecs": 4276,
+  "completed_depth": 5,
+  "construction_CPU": 120.737613,
+  "construction_CPU_cap": 120.0,
+  "construction_CPU_seconds": 120.501439,
+  "construction_stop_reason": "CONSTRUCTION_CPU_CAP",
+  "decision_count": 6,
+  "exact_singlet_policy_score": true,
+  "members": [
+    {
+      "actions": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            10,
+            11
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            24,
+            25
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            7
+          ],
+          "target": [
+            13,
+            28
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            10,
+            27
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            3,
+            4
+          ],
+          "target": [
+            23,
+            24
+          ],
+          "theta": -0.39269908169872414
+        }
+      ],
+      "id": "470a2ef2fc18db1c4e3594ccca204d48448e8626aa58bdc03dd1689f9bbb2bad",
+      "resources": {
+        "cnot_count": 63,
+        "cnot_depth": 22,
+        "compiler": {
+          "basis": [
+            "rz",
+            "ry",
+            "rx",
+            "h",
+            "s",
+            "sdg",
+            "x",
+            "cx"
+          ],
+          "coupling": "all-to-all",
+          "optimization_level": 1,
+          "seed": 8137
+        },
+        "native_2q_count": null,
+        "native_2q_depth": null,
+        "native_status": "NOT_CONFIGURED_NO_HARDWARE_TARGET",
+        "parameter_count": 5,
+        "selected_operator_count": 5,
+        "total_depth": 43,
+        "two_qubit_count": 63,
+        "two_qubit_depth": 22
+      },
+      "support": [
+        4013492747108352,
+        4014592241958912,
+        4024487846608896,
+        4065994418946048,
+        4067093913796608,
+        4076989518446592,
+        4224598778314752,
+        4225698273165312,
+        4235593877815296,
+        4277100450152448,
+        4278199945003008,
+        4288095549652992,
+        4435704809521152,
+        4436804304371712,
+        4446699909021696,
+        4488206481358848,
+        4489305976209408,
+        4499201580859392
+      ]
+    },
+    {
+      "actions": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            10,
+            11
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            24,
+            25
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            7
+          ],
+          "target": [
+            13,
+            28
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            11,
+            26
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            4
+          ],
+          "target": [
+            23,
+            24
+          ],
+          "theta": -0.7853981633974483
+        }
+      ],
+      "id": "8e353d1546201f1060d358b03564dba4498046a7925ddc9437825bf624e7e693",
+      "resources": {
+        "cnot_count": 63,
+        "cnot_depth": 22,
+        "compiler": {
+          "basis": [
+            "rz",
+            "ry",
+            "rx",
+            "h",
+            "s",
+            "sdg",
+            "x",
+            "cx"
+          ],
+          "coupling": "all-to-all",
+          "optimization_level": 1,
+          "seed": 8137
+        },
+        "native_2q_count": null,
+        "native_2q_depth": null,
+        "native_status": "NOT_CONFIGURED_NO_HARDWARE_TARGET",
+        "parameter_count": 5,
+        "selected_operator_count": 5,
+        "total_depth": 43,
+        "two_qubit_count": 63,
+        "two_qubit_depth": 22
+      },
+      "support": [
+        4012393252257792,
+        4014592241958912,
+        4024487846608896,
+        4064894924095488,
+        4067093913796608,
+        4076989518446592,
+        4223499283464192,
+        4225698273165312,
+        4235593877815296,
+        4276000955301888,
+        4278199945003008,
+        4288095549652992,
+        4434605314670592,
+        4436804304371712,
+        4446699909021696,
+        4487106986508288,
+        4489305976209408,
+        4499201580859392
+      ]
+    },
+    {
+      "actions": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            10,
+            11
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            24,
+            25
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            7
+          ],
+          "target": [
+            13,
+            28
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            11,
+            26
+          ],
+          "theta": -0.39269908169872414
+        },
+        {
+          "source": [
+            3,
+            4
+          ],
+          "target": [
+            23,
+            24
+          ],
+          "theta": -0.39269908169872414
+        }
+      ],
+      "id": "c83288c1eec7f68a08f59c138c4addad08602ef5a7914480794a644e45c9f280",
+      "resources": {
+        "cnot_count": 63,
+        "cnot_depth": 22,
+        "compiler": {
+          "basis": [
+            "rz",
+            "ry",
+            "rx",
+            "h",
+            "s",
+            "sdg",
+            "x",
+            "cx"
+          ],
+          "coupling": "all-to-all",
+          "optimization_level": 1,
+          "seed": 8137
+        },
+        "native_2q_count": null,
+        "native_2q_depth": null,
+        "native_status": "NOT_CONFIGURED_NO_HARDWARE_TARGET",
+        "parameter_count": 5,
+        "selected_operator_count": 5,
+        "total_depth": 43,
+        "two_qubit_count": 63,
+        "two_qubit_depth": 22
+      },
+      "support": [
+        4012393252257792,
+        4014592241958912,
+        4024487846608896,
+        4064894924095488,
+        4067093913796608,
+        4076989518446592,
+        4223499283464192,
+        4225698273165312,
+        4235593877815296,
+        4276000955301888,
+        4278199945003008,
+        4288095549652992,
+        4434605314670592,
+        4436804304371712,
+        4446699909021696,
+        4487106986508288,
+        4489305976209408,
+        4499201580859392
+      ]
+    },
+    {
+      "actions": [
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            10,
+            11
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            4,
+            5
+          ],
+          "target": [
+            24,
+            25
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            6,
+            7
+          ],
+          "target": [
+            13,
+            28
+          ],
+          "theta": 0.7853981633974483
+        },
+        {
+          "source": [
+            8,
+            9
+          ],
+          "target": [
+            10,
+            27
+          ],
+          "theta": -0.7853981633974483
+        },
+        {
+          "source": [
+            2,
+            5
+          ],
+          "target": [
+            22,
+            25
+          ],
+          "theta": 0.39269908169872414
+        }
+      ],
+      "id": "d3f5fdb4bcc32038cd3ae229014fc311bf84b292fa624c4667062756705ae30f",
+      "resources": {
+        "cnot_count": 63,
+        "cnot_depth": 22,
+        "compiler": {
+          "basis": [
+            "rz",
+            "ry",
+            "rx",
+            "h",
+            "s",
+            "sdg",
+            "x",
+            "cx"
+          ],
+          "coupling": "all-to-all",
+          "optimization_level": 1,
+          "seed": 8137
+        },
+        "native_2q_count": null,
+        "native_2q_depth": null,
+        "native_status": "NOT_CONFIGURED_NO_HARDWARE_TARGET",
+        "parameter_count": 5,
+        "selected_operator_count": 5,
+        "total_depth": 43,
+        "two_qubit_count": 63,
+        "two_qubit_depth": 22
+      },
+      "support": [
+        3802386715901952,
+        3803486210752512,
+        3813381815402496,
+        3854888387739648,
+        3855987882590208,
+        3865883487240192,
+        4224598778314752,
+        4225698273165312,
+        4235593877815296,
+        4277100450152448,
+        4278199945003008,
+        4288095549652992,
+        4435704809521152,
+        4436804304371712,
+        4446699909021696,
+        4488206481358848,
+        4489305976209408,
+        4499201580859392
+      ]
+    }
+  ],
+  "meta": {
+    "case": "N2-cc-pVDZ-10e26o-1.2",
+    "core_energy": -78.44152297176902,
+    "hf_energy_Ha": -108.91405197505186,
+    "hf_id": 4499201580859392,
+    "n_qubits": 52,
+    "nalpha": 5,
+    "nbeta": 5,
+    "norb": 26,
+    "problem_id": "786394126b6990cd5f34f4719bbcd11f78b070ab0332462e76f43b790ea98a85"
+  },
+  "molecule_label_used": false,
+  "named_H_requests": 2197563,
+  "pilot_model_shots": 10784,
+  "proposal_calls": 6,
+  "raw_observed_archive_unique": 100,
+  "reference_information_used": false,
+  "seed": 5203,
+  "spin_score_distinct_basis_solves": 112,
+  "spin_score_matvec_calls": 4276,
+  "spin_score_max_selected_dimension": 625,
+  "spin_score_min_singlet_dimension": 1,
+  "spin_score_same_basis_cache_hits": 342,
+  "temporary_non_improving_paths_allowed": true
+}

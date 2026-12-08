@@ -1,0 +1,321 @@
+{
+  "files": [
+    {
+      "path": "software-diagnostics/analyze_validation.py",
+      "sha256": "289a73633ad1dfa14e45bcb0ddbcd61fb0c1391bae68d6612f31b1c2ba6c0be9"
+    },
+    {
+      "path": "software-diagnostics/score_ablation.py",
+      "sha256": "11483f4a76b036e79b8e02d5906d76706a8e0ad8742b6d350fb209deab573dbb"
+    },
+    {
+      "path": "software-diagnostics/start_phase2.py",
+      "sha256": "d2401ab27eae4d5f54e358e0d2b5b56e890d8407cb7d75bf919509209e5653d6"
+    },
+    {
+      "path": "software-diagnostics/adapt_math.py",
+      "sha256": "16f7eb524f51ad23a226758a6d25bd96dc59043417378757eda2fd58c78615d4"
+    },
+    {
+      "path": "software-diagnostics/adapt_experiment.py",
+      "sha256": "f58e8d14a1c6ab8f850405a92baf1798f54ca2fbf287542a482a6e1dcdd49c0c"
+    },
+    {
+      "path": "software-diagnostics/product_space_bound.py",
+      "sha256": "d5a1468c71c304cc34b9a79cf8187c2dce6eafba5ad3cf60c7fb0f0adc834802"
+    },
+    {
+      "path": "software-diagnostics/adapt_qualification.py",
+      "sha256": "b11d56c316feb50730135a344d4a5b6958e29cd545fb2b06e948241547632757"
+    },
+    {
+      "path": "software-diagnostics/start_adapt.py",
+      "sha256": "fea83dcdf2df3eda883c5a36bd3c6cc4bb98739a2ea9a095e367535dc6f90df9"
+    },
+    {
+      "path": "software-diagnostics/sparse_support_audit.py",
+      "sha256": "21125ddc828152af6affb98ba0bcdc79e03c56d8f5810720f19fd04933858ec5"
+    },
+    {
+      "path": "software-diagnostics/large_fixed_bank_diagnostic.py",
+      "sha256": "d3da2fc188c8c2bdcde48f0be854f3cf137532d49f5ef6d95edd50db570f3162"
+    },
+    {
+      "path": "software-diagnostics/classical_controls.py",
+      "sha256": "54b249d389b9f12da0f3565aac5d246632f5ecb1f219a6d4164186af6d2053ef"
+    },
+    {
+      "path": "software-diagnostics/plot_validation.py",
+      "sha256": "0b48278621ebdaa1eff020ce8483e9fbd214dda3c6f90e474bfc71a4b1a340ef"
+    },
+    {
+      "path": "software-diagnostics/residual_score_identity.py",
+      "sha256": "a2fcc998a9d3100c999acf4b8253a14fc17d81aec4ef022ebd6a12d6e0c52adf"
+    },
+    {
+      "path": "software-diagnostics/qualification.py",
+      "sha256": "2af9e86b30035620256e04ffc50387a5e1172c5b7fcad2ce6cab6ce7ea497d84"
+    },
+    {
+      "path": "software-diagnostics/readout_crosscheck.py",
+      "sha256": "f3459e28b9c4e979f45283065688bf2d51e89e8a6198569af67420ac268118e0"
+    },
+    {
+      "path": "software-diagnostics/run_experiment.py",
+      "sha256": "50725d028e8b7275a45f11c6146e6323f8b41b6d6632a0998c823440ffe29c3b"
+    },
+    {
+      "path": "software-diagnostics/start_phase1.py",
+      "sha256": "b4561ce1676c1723a1aa485d5bc0ad2b1ef1c6637a68c5dc295bb1663a52276d"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/metrics.py",
+      "sha256": "1c3ea6f954a721237a18a21311e94c86b9145dde8a636ad74dee840af2637834"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/gpu_remote.py",
+      "sha256": "8d9b2a22fb3ab0e84dc482972dbdb4117313a9c00e95d0c14a2bd644c31e6479"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/sqdrift_ensemble.py",
+      "sha256": "2f5c2cd0a6d1b527fc427d2b6ae75ddce2c39d994ffc6bc46d949abf1db86c87"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/ansatz.py",
+      "sha256": "a0b91f8fad8af9bb3968272435aee71a66832cab1dda3a5cffadacc0dc7cfdb6"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/__init__.py",
+      "sha256": "1f31dd4c769758aa64a861f99b5062b0c34c571917972906777ea9c3ff318dcd"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/sqdrift_sdk_session.py",
+      "sha256": "d788b779a602740dec0402de69f6c242721be209c86cd9226baa2f22014fe2b2"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/sqdrift_sdk_export.py",
+      "sha256": "2ab2aa0cee06e62085e770cc227bb0f71b3c5d3e0e5a5dfc6f1d2d776415d661"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/lucj.py",
+      "sha256": "241d5879a322c5311e82a4ef2d7fb79377c05d559f5f2bc4df9ffef3eafd14a6"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/time_evolution_primitives.py",
+      "sha256": "f317d4de626c349e0666bbe9d3724653e96b4ad14b69e03df67c6a0756a337c0"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/integral_connections.py",
+      "sha256": "d2cea7af28a6892125e8286cfb4d25ce34de062d6e0dea358cc83e1033411f2b"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/local_sampler_primitives.py",
+      "sha256": "8ac676fd06aa916ea96b04f3306c88263173a29f076ab94678c27092fd518288"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/common.py",
+      "sha256": "7567077f4cab361789f1104224312412146723b0df94c3d48e7df1b6087913cc"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/circuit_sampling_runtime.py",
+      "sha256": "8315d488aacfc2c6f605708ab6f06d14e1653493c187eb18c8227665233c6918"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/resource_adaptive_sampler.py",
+      "sha256": "7395ea00b8139e7a140974f917f5fdcdca399755ee9f41442e201761d9b5e468"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/chemistry.py",
+      "sha256": "bd0a4f069f3a573b835d0abed813e2e4c766cce55d29f33f83a292a7f84c110d"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/integral_hamiltonian.py",
+      "sha256": "387938ebc0bf6705504f0ce8b5bcd2554cdcc08194aae5d3a4ea716a7c96dc66"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/sqdrift_qualify.py",
+      "sha256": "9d541bb5880be87e716334b2ca5fe674af8f48927289c284b9017bf3b0459aaf"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/mps_sampling.py",
+      "sha256": "2cd4fe594df2a7460dbbd9f213da53344d1b4a41e2ff5d812ffea50f997ffe9d"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/sqdrift_native_worker.py",
+      "sha256": "ee9a19c4b01d322057bfbc4ef929044fada01f470f8f816e617f3f7367fd529b"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/sqdrift_execution.py",
+      "sha256": "2e3c5a03fbfb079b7d51372d915db30622540b5182ef20e87dd62e7cbb42e10f"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/ci.py",
+      "sha256": "54ddd42b11f64e5b48adf8670ab99e714c222762f29f468f47fc6ce72c551b52"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/budget.py",
+      "sha256": "e92096e4b9207d006a30fa62ec79921d472f983f26e792b11f2ffb4283fcc5f5"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/sparse_raacs.py",
+      "sha256": "8b6b5b464bb314f21bf2e2e0a40fc267c2cbe4754ff33174964f40e3d3f2b1f5"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/tn_final_readout.py",
+      "sha256": "06b30d908575bd50d28b01f4ca1612e106397c888d221af464fe86d572fb25b5"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/io.py",
+      "sha256": "7d99d6c1d1ece79f333d059a1a884cf0dfc6e834072e9c6e7048054030551a83"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/__init__.py",
+      "sha256": "2fb6f581cf0b8337bad23a34c6b8a133b2e46b55ebb0f7db986b7f1ae9a02346"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/lucj.py",
+      "sha256": "8e6c9c9a4b1d19e0e493cad899a33a1d4c74ea3819a05d5788aae98a88607c53"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/author_compressed.py",
+      "sha256": "9fbc9c0c0a3a03064510cd25aa06f1b7a8493b50f922991a482a4d5ab11b9d1b"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/input_adapter.py",
+      "sha256": "027155bd1d6f2fd9e612c09268b8a736b3247252932ef8d99d4a576d81ed6851"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/gpu_qualification.py",
+      "sha256": "2ab8a1f7c84e5af972a5a236af748a00055314219fa299bda39a78019a91a23c"
+    },
+    {
+      "path": "software-diagnostics/native/paperstudy/common_execution.py",
+      "sha256": "c031e4364d229f86f06a4b52b5f45cb4fda4936a33ea756ac0ba2ccce11bcc76"
+    },
+    {
+      "path": "software-diagnostics/native/raacsnext/paths.py",
+      "sha256": "46d449e87457c6e2eeb1a0a2a1da0dc4f145bb64c237254799dcc917974afa7d"
+    },
+    {
+      "path": "software-diagnostics/native/raacsnext/io.py",
+      "sha256": "a6cc2811c31bfc69eb1d5efc3538a80e8c75b80cef3a99d972ace1f63c9dbea3"
+    },
+    {
+      "path": "software-diagnostics/native/raacsnext/policy.py",
+      "sha256": "8fa7fece5e52fe6f638119ba380a7ad400826a84d62c0a84f0c0712f3c3cb7d8"
+    },
+    {
+      "path": "software-diagnostics/native/raacsnext/__init__.py",
+      "sha256": "741602a2089be8c6440aaac09791c05ec5d53ab208836e75dcf3721b7a6f5df7"
+    },
+    {
+      "path": "software-diagnostics/native/raacsnext/sampler.py",
+      "sha256": "e93cdf17798d2f30df726bd51dc36fffdf21b87e8b8ae6f16042b7618f52f311"
+    },
+    {
+      "path": "software-diagnostics/native/frontierloop/journal.py",
+      "sha256": "50901b23d0a6ac46523be5158e03a828adc37bf8c7b7f242bb787762a569e94b"
+    },
+    {
+      "path": "software-diagnostics/native/frontierloop/paths.py",
+      "sha256": "54904122edd356bdf399db101b93c36ebd3a8b5ea19316f78940d811efe9b13d"
+    },
+    {
+      "path": "software-diagnostics/native/frontierloop/io.py",
+      "sha256": "3f31e25a58469a645de985f25cf033f16c7c1b1b5698db02d85d3ac7b5d238b7"
+    },
+    {
+      "path": "software-diagnostics/native/frontierloop/__init__.py",
+      "sha256": "4941f13d1d22bb80b01e48c8a17b006297dc51485c4e777bbf2037b39dc729f7"
+    },
+    {
+      "path": "software-diagnostics/native/frontierloop/bank.py",
+      "sha256": "3feb49ff00cae00f7da04c21b6fe9e1ea38e318356895a5a1340dcb0d385d1a1"
+    },
+    {
+      "path": "software-diagnostics/native/frontierloop/singlet.py",
+      "sha256": "e7726fde1a5a907e15c15ee4192133eade3a6c71902009e0c7b6954ad5dda8a2"
+    },
+    {
+      "path": "software-diagnostics/native/frontierloop/singlet_cache.py",
+      "sha256": "164048df73ebc96b1ee697e6bb0d447d2350b446f921e08b3c9971553010c0a7"
+    },
+    {
+      "path": "software-diagnostics/native/frontierloop/spin_beam.py",
+      "sha256": "88ae24648b5302e15b62303579bf96a17f6fca4e12a5b22e5b21cf2f65ef4d04"
+    },
+    {
+      "path": "software-diagnostics/native/frontierloop/beam.py",
+      "sha256": "08574d5c7b057df7c6ce365cd91fc411330c63b0650b473a1e24b3bd6515417b"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/circuits.py",
+      "sha256": "adc205b9c84cf4aa2ed42faecfd62279007bc37d4eafc33b9b6d353ae407cc18"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/pools.py",
+      "sha256": "9ed927cc6bc2c270caeb7a4a2d734333a33f40d1d24bb7a9e72e39c73754f984"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/op_conv.py",
+      "sha256": "09c28532dceec5e046d4f6fc6e34f3be13da9d19bc7766ac7f8f70449a6736e2"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/hamiltonians.py",
+      "sha256": "c39ce372be352f8800a1aac6a8746122be0b48907a92ca04ab55a9bfb4ac6a74"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/__init__.py",
+      "sha256": "f758807ac5237d835b7fdc53305a8a7a9a028b108b1a87296a4ef5ebe450497d"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/minimize.py",
+      "sha256": "3aa929156a8432e83a432fd192a41ec2d59eaa7a0465a9d8108788d01740d2c4"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/tensor_helpers.py",
+      "sha256": "d1850ae459e7a56966b77e9d42f6143e228e7b9e82d28c98fe4261d82efc441d"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/matrix_tools.py",
+      "sha256": "db3ce9a22649ac4f6cea39f952a6f7c9485a22881d8cfad4d75e7b0f5598a9c0"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/utils.py",
+      "sha256": "9a37cc1a7349956c3b957ed0d30b0565759e88b668af46e99c4d1eeb69e093d5"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/chemistry.py",
+      "sha256": "ffec3b57a956209b9d95cbe5509e2afe3f3fb02f130500ce6acfdff87aea90a2"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/molecules.py",
+      "sha256": "b04224f7e8346e899a353f3b739b010ab23b1625121f499645681911e792ee05"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/algorithms/adapt_data.py",
+      "sha256": "89cbedb3cbcc9e06807b645fbdcd8575741aca8d540c0da6af16590fcd877629"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/algorithms/__init__.py",
+      "sha256": "36dcbfe9b09e14f20e61b6255ea69a00806d61f4cd99c937e85b2a93dd15b517"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/adaptvqe/algorithms/adapt_vqe.py",
+      "sha256": "a2db9aa5a49e655862093d7c8843b3df9419b2017fd01277b23de0ae89e103fd"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/study/__init__.py",
+      "sha256": "7f8c0f855c5cb560d80ff2f020e9283f15e12945507b9058d363e76e033a3995"
+    },
+    {
+      "path": "software-diagnostics/native/benchmark/study/core.py",
+      "sha256": "61ca37b4c7f4774e5790258ab71d14540240196cfc8ed658be6029a2eff3a97d"
+    },
+    {
+      "path": "software-diagnostics/native/vendor/ceo/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  ],
+  "scope": "Local scientific source snapshot; does not replace earlier frozen phase1, phase2 or ADAPT protocols. Original rights retained; vendor LICENSE included."
+}

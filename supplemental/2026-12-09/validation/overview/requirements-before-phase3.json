@@ -1,0 +1,18 @@
+{
+  "goal_complete": false,
+  "goal": "追加実験を行い、既存論文に対する新規性を厳密に分析する。元の8項目を維持する。",
+  "completed_batches": {"phase1_RAACS": 80, "phase2_RAACS": 220, "ADAPT_family": 240, "classical_controls": 178, "fixed_large_bank_readout_repetitions": 480},
+  "scope_notes": ["全てローカルCPU上のシミュレーション。実機測定は0回。", "追加の後処理比較500件は同じ最終測定データを再利用した診断であり、新しい回路構成試行とは数えない。", "探索的な比較であり、独立した分子条件での確認試験は未実施。"],
+  "requirements": [
+    {"id": 1, "requirement": "参照値・スピン・エネルギー評価", "status": "partial", "evidence": ["qualification/summary.json", "classical-controls/qualification.json", "analysis/audit.json"], "remaining": ["大きな系の参照状態、基底・活性空間とスピンの独立確認", "大きな系の物理的エネルギーと罰則項の分離"]},
+    {"id": 2, "requirement": "探索時と最終評価時のCI空間の整合", "status": "partial", "evidence": ["phase1-summary.json", "phase2-terminal.json", "product-space-bound/summary.json", "readout-crosscheck/summary.json"], "remaining": ["一次選別だけ・組合せ選択だけを変更する条件の分離", "R=8以上への拡張", "観測行列式を直接選ぶ最終評価に合わせたRAACSの構成と比較"]},
+    {"id": 3, "requirement": "1・2・4回路の比較", "status": "partial", "evidence": ["phase2-protocol.json", "analysis/group-summary.csv"], "remaining": ["独立に構成した回路を単純に併合する対照", "候補評価数も揃えた比較", "より大きなCI空間での確認"]},
+    {"id": 4, "requirement": "演算子選択基準の比較", "status": "partial", "evidence": ["phase2-protocol.json", "analysis/exploratory-contrasts.csv", "residual-score-identity/results.json"], "remaining": ["小さい直積空間の誤差下限に制約されない条件での比較", "占有条件の正値フィルタ自体の効果の分離", "同じ候補群の順位を比較する診断", "独立した条件で設定を固定した確認"]},
+    {"id": 5, "requirement": "古典計算だけの対照", "status": "partial", "evidence": ["classical-controls/results.json", "sparse-support-audit/results.json", "product-space-bound/summary.json"], "remaining": ["大きな系での古典対照", "実行時間を主張する場合の最適化されたHCI実装との比較", "回路長を拡張したときの精度と古典シミュレーション費用の同時評価"]},
+    {"id": 6, "requirement": "ADAPT-QSCI等との比較と新規性", "status": "partial", "evidence": ["adapt-controls/qualification.json", "adapt-controls/protocol.json", "adapt-controls/terminal.json", "novelty-assessment.txt", "readout-crosscheck/summary.json"], "remaining": ["ADAPT-QSCIの原論文の数値例の再現確認", "HF配置分離法の原論文と同じ初期状態準備条件での比較", "QREとの直接数値比較", "LUCJ/SqDRIFTの既存比較の再監査", "DF-SQD等の本文を含む関連研究の確認", "公開履歴を含む先取性の確認"]},
+    {"id": 7, "requirement": "測定不足と回路の制限の分離", "status": "partial", "evidence": ["large-fixed-bank-v2/summary.json", "sparse-support-audit/results.json"], "remaining": ["複数の新しい構成seedでの検証", "探索CPU上限と回路長の変更", "配置数だけでなく大きな系のエネルギー改善の評価"]},
+    {"id": 8, "requirement": "結合制約・雑音を含む比較", "status": "not_started_conditional", "evidence": [], "remaining": ["結合構造を固定したコンパイル後の資源比較", "最終測定時と探索時の雑音の影響の分離"], "claim_boundary": "実機での有効性を主張していない。実機への有効性を主張する場合には必須。"}
+  ],
+  "next_priority": ["R=8以上で探索目的と最終評価を揃える", "観測行列式を直接用いる空間と直積空間の両方で、構成目的を揃えて比較する", "新しい分子条件での確認試験", "QRE等との比較を拡充する"],
+  "remote_state": "先行ターンのA100 SSH稼働確認は自動承認審査で拒否された。回避していない。CPUでの進捗は可能であり、全体をblockedとはしていない。"
+}

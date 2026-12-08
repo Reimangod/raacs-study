@@ -1,0 +1,4 @@
+attempted_shots,projection_gain_mHa,independent_bootstrap95_mHa,bonferroni_three_contrasts_bootstrap_interval_mHa,inference
+10000,1.0394022223600388,"[0.26520771314115343, 1.8340106738558315]","[0.09463284155869225, 1.992151729233826]",Exploratory independent-branch bootstrap; checkpoints within each trajectory are correlated
+100000,-0.25678530062587157,"[-0.9627056087062684, 0.4575963332913304]","[-1.1119224447249707, 0.615935639284351]",Exploratory independent-branch bootstrap; checkpoints within each trajectory are correlated
+1000000,1.587155183010836,"[1.1849917716803688, 1.9916276069337582]","[1.0919220495159556, 2.0792008209093495]",Exploratory independent-branch bootstrap; checkpoints within each trajectory are correlated

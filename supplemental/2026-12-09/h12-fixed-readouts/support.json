@@ -1,0 +1,17 @@
+{
+  "7000": {
+    "expected_unseen_distinct_direct": 26.864979212330123,
+    "expected_unseen_shots": 30.8748973764349,
+    "probability_any_unseen_direct": 0.999999999999963
+  },
+  "7001": {
+    "expected_unseen_distinct_direct": 1.2584007171469218,
+    "expected_unseen_shots": 1.2743139350310666,
+    "probability_any_unseen_direct": 0.7204181705437501
+  },
+  "7002": {
+    "expected_unseen_distinct_direct": 0.2922193084573261,
+    "expected_unseen_shots": 0.29588324618181555,
+    "probability_any_unseen_direct": 0.2561346540684907
+  }
+}

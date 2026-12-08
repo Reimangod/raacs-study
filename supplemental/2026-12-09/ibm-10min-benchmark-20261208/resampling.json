@@ -1,0 +1,191 @@
+[
+  {
+    "method": "B4",
+    "seed": "280101",
+    "shots": 4096,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "B4",
+    "seed": "280101",
+    "shots": 16384,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "B4",
+    "seed": "280101",
+    "shots": 32768,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "B4",
+    "seed": "280102",
+    "shots": 4096,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "B4",
+    "seed": "280102",
+    "shots": 16384,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "B4",
+    "seed": "280102",
+    "shots": 32768,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "B4",
+    "seed": "280103",
+    "shots": 4096,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "B4",
+    "seed": "280103",
+    "shots": 16384,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "B4",
+    "seed": "280103",
+    "shots": 32768,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ1",
+    "seed": "280101",
+    "shots": 4096,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ1",
+    "seed": "280101",
+    "shots": 16384,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ1",
+    "seed": "280101",
+    "shots": 32768,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ1",
+    "seed": "280102",
+    "shots": 4096,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ1",
+    "seed": "280102",
+    "shots": 16384,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ1",
+    "seed": "280102",
+    "shots": 32768,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ1",
+    "seed": "280103",
+    "shots": 4096,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ1",
+    "seed": "280103",
+    "shots": 16384,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ1",
+    "seed": "280103",
+    "shots": 32768,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ2",
+    "seed": "280101",
+    "shots": 4096,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ2",
+    "seed": "280101",
+    "shots": 16384,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ2",
+    "seed": "280101",
+    "shots": 32768,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ2",
+    "seed": "280102",
+    "shots": 4096,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ2",
+    "seed": "280102",
+    "shots": 16384,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ2",
+    "seed": "280102",
+    "shots": 32768,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ2",
+    "seed": "280103",
+    "shots": 4096,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ2",
+    "seed": "280103",
+    "shots": 16384,
+    "repeats": 100,
+    "filled": 100
+  },
+  {
+    "method": "LUCJ2",
+    "seed": "280103",
+    "shots": 32768,
+    "repeats": 100,
+    "filled": 100
+  }
+]

@@ -1,0 +1,807 @@
+{
+  "elapsed_seconds": 158.52020406723022,
+  "failed": 0,
+  "records": [
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns1024__120410.log",
+      "method": "adapt-qsci",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns256__120410.log",
+      "method": "adapt-qsci",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns1024__120410.log",
+      "method": "hf-separated-exact2",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns256__120410.log",
+      "method": "hf-separated-exact2",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns256__120410.log",
+      "method": "adapt-qsci",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns1024__120410.log",
+      "method": "adapt-qsci",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns256__120410.log",
+      "method": "hf-separated-exact2",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns1024__120410.log",
+      "method": "hf-separated-exact2",
+      "seed": 120410
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns1024__120411.log",
+      "method": "adapt-qsci",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns256__120411.log",
+      "method": "adapt-qsci",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns1024__120411.log",
+      "method": "hf-separated-exact2",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns256__120411.log",
+      "method": "hf-separated-exact2",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns256__120411.log",
+      "method": "adapt-qsci",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns1024__120411.log",
+      "method": "adapt-qsci",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns256__120411.log",
+      "method": "hf-separated-exact2",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns1024__120411.log",
+      "method": "hf-separated-exact2",
+      "seed": 120411
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns256__120412.log",
+      "method": "adapt-qsci",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns1024__120412.log",
+      "method": "adapt-qsci",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns256__120412.log",
+      "method": "hf-separated-exact2",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns256__120412.log",
+      "method": "adapt-qsci",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns1024__120412.log",
+      "method": "hf-separated-exact2",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns1024__120412.log",
+      "method": "adapt-qsci",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns256__120412.log",
+      "method": "hf-separated-exact2",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns1024__120412.log",
+      "method": "hf-separated-exact2",
+      "seed": 120412
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns256__120413.log",
+      "method": "adapt-qsci",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns1024__120413.log",
+      "method": "adapt-qsci",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns256__120413.log",
+      "method": "hf-separated-exact2",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns1024__120413.log",
+      "method": "hf-separated-exact2",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns1024__120413.log",
+      "method": "adapt-qsci",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns256__120413.log",
+      "method": "adapt-qsci",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns256__120413.log",
+      "method": "hf-separated-exact2",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns1024__120413.log",
+      "method": "hf-separated-exact2",
+      "seed": 120413
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns256__120414.log",
+      "method": "adapt-qsci",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns1024__120414.log",
+      "method": "adapt-qsci",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns256__120414.log",
+      "method": "hf-separated-exact2",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns256__120414.log",
+      "method": "adapt-qsci",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns1024__120414.log",
+      "method": "hf-separated-exact2",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns1024__120414.log",
+      "method": "adapt-qsci",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns256__120414.log",
+      "method": "hf-separated-exact2",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns1024__120414.log",
+      "method": "hf-separated-exact2",
+      "seed": 120414
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns256__120415.log",
+      "method": "adapt-qsci",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns1024__120415.log",
+      "method": "adapt-qsci",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns256__120415.log",
+      "method": "hf-separated-exact2",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns256__120415.log",
+      "method": "adapt-qsci",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns1024__120415.log",
+      "method": "hf-separated-exact2",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns256__120415.log",
+      "method": "hf-separated-exact2",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns1024__120415.log",
+      "method": "adapt-qsci",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns1024__120415.log",
+      "method": "hf-separated-exact2",
+      "seed": 120415
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns256__120416.log",
+      "method": "adapt-qsci",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns1024__120416.log",
+      "method": "adapt-qsci",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns1024__120416.log",
+      "method": "hf-separated-exact2",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns256__120416.log",
+      "method": "hf-separated-exact2",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns256__120416.log",
+      "method": "adapt-qsci",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns1024__120416.log",
+      "method": "adapt-qsci",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns1024__120416.log",
+      "method": "hf-separated-exact2",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns256__120416.log",
+      "method": "hf-separated-exact2",
+      "seed": 120416
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns256__120417.log",
+      "method": "adapt-qsci",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns1024__120417.log",
+      "method": "adapt-qsci",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns256__120417.log",
+      "method": "hf-separated-exact2",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns256__120417.log",
+      "method": "adapt-qsci",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns1024__120417.log",
+      "method": "hf-separated-exact2",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns1024__120417.log",
+      "method": "adapt-qsci",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns1024__120417.log",
+      "method": "hf-separated-exact2",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns256__120417.log",
+      "method": "hf-separated-exact2",
+      "seed": 120417
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns256__120418.log",
+      "method": "adapt-qsci",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns1024__120418.log",
+      "method": "adapt-qsci",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns256__120418.log",
+      "method": "hf-separated-exact2",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns1024__120418.log",
+      "method": "hf-separated-exact2",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns256__120418.log",
+      "method": "adapt-qsci",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns1024__120418.log",
+      "method": "adapt-qsci",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns1024__120418.log",
+      "method": "hf-separated-exact2",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns256__120418.log",
+      "method": "hf-separated-exact2",
+      "seed": 120418
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns256__120419.log",
+      "method": "adapt-qsci",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__BeH2_R2.5__Ns1024__120419.log",
+      "method": "adapt-qsci",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns256__120419.log",
+      "method": "hf-separated-exact2",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "BeH2_R2.5",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__BeH2_R2.5__Ns1024__120419.log",
+      "method": "hf-separated-exact2",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns256__120419.log",
+      "method": "adapt-qsci",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/adapt-qsci__H6_R2.2__Ns1024__120419.log",
+      "method": "adapt-qsci",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 1024,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns1024__120419.log",
+      "method": "hf-separated-exact2",
+      "seed": 120419
+    },
+    {
+      "D": 64,
+      "Ns": 256,
+      "R": 8,
+      "case": "H6_R2.2",
+      "exit_code": 0,
+      "log": "adapt64-logs/hf-separated-exact2__H6_R2.2__Ns256__120419.log",
+      "method": "hf-separated-exact2",
+      "seed": 120419
+    }
+  ],
+  "total": 80
+}

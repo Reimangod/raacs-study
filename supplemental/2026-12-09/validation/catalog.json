@@ -1,0 +1,522 @@
+[
+  {
+    "study": "adapt-controls",
+    "json_records": 9337,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "adapt-paper-reproduction",
+    "json_records": 394,
+    "archive_parts": 2,
+    "csv": 3,
+    "notes": 1,
+    "source": 1
+  },
+  {
+    "study": "adapt-raacs-paper-inputs-v1",
+    "json_records": 263,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "analysis",
+    "json_records": 2,
+    "archive_parts": 1,
+    "csv": 5,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "bank-budget",
+    "json_records": 3284,
+    "archive_parts": 1,
+    "csv": 3,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "bank-budget-engineering",
+    "json_records": 25,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "bank-d128-v1",
+    "json_records": 3690,
+    "archive_parts": 10,
+    "csv": 0,
+    "notes": 2,
+    "source": 0
+  },
+  {
+    "study": "ci-factorial-v1",
+    "json_records": 2408,
+    "archive_parts": 6,
+    "csv": 1,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "ci-score-paired-v1",
+    "json_records": 202,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "ci-space-counterfactual-v1",
+    "json_records": 6,
+    "archive_parts": 1,
+    "csv": 2,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "classical-controls",
+    "json_records": 182,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "classical-spin-budget",
+    "json_records": 3,
+    "archive_parts": 1,
+    "csv": 1,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "fe-classical-exchange-v1",
+    "json_records": 3,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "fixed-gate-noise-v1",
+    "json_records": 17,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 2
+  },
+  {
+    "study": "fixed-parent-connectivity-v1",
+    "json_records": 2,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 1
+  },
+  {
+    "study": "fixed-parent-exhaustive-v1",
+    "json_records": 9,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 2,
+    "source": 4
+  },
+  {
+    "study": "fixed-score-diagnostic",
+    "json_records": 3,
+    "archive_parts": 1,
+    "csv": 1,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "h12-expand-compare-v1",
+    "json_records": 209,
+    "archive_parts": 1,
+    "csv": 4,
+    "notes": 2,
+    "source": 0
+  },
+  {
+    "study": "h12-iterative-classical-pilot-v1",
+    "json_records": 17,
+    "archive_parts": 1,
+    "csv": 1,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "h12-paired-cpu-v1",
+    "json_records": 216,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "h12-proposal-comparison-v1",
+    "json_records": 268,
+    "archive_parts": 1,
+    "csv": 2,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "h12-raacs-proposals-v1",
+    "json_records": 44,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 1
+  },
+  {
+    "study": "h12-raacs-proposals-v2",
+    "json_records": 422,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "h12-rich-classical-v1",
+    "json_records": 62,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "h12-two-bonds-a100-v1",
+    "json_records": 54,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "incremental-proposals-v1",
+    "json_records": 4,
+    "archive_parts": 1,
+    "csv": 2,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "joint-marginal-replication-v1",
+    "json_records": 40,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "joint-marginal-v1",
+    "json_records": 3,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 1
+  },
+  {
+    "study": "joint-number-conditioned-v1",
+    "json_records": 40,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "joint-spin-blocks-v1",
+    "json_records": 40,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "large-cas-budget-curve-v1",
+    "json_records": 5,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "large-cas-proposal-v1",
+    "json_records": 11,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "large-cas-singlet-cap-v1",
+    "json_records": 2,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "large-classical-hf-v1",
+    "json_records": 6,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 1
+  },
+  {
+    "study": "large-depth-v1",
+    "json_records": 280,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "large-doci-v1",
+    "json_records": 4,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "large-fixed-bank",
+    "json_records": 6,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "large-fixed-bank-energy-v1",
+    "json_records": 6,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 1
+  },
+  {
+    "study": "large-fixed-bank-v2",
+    "json_records": 6,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "large-readout-replicates-v1",
+    "json_records": 13,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "large-reference-v1",
+    "json_records": 17,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "marginal-rollout-v1",
+    "json_records": 402,
+    "archive_parts": 2,
+    "csv": 0,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "n2-52-ibm-construction",
+    "json_records": 25,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "n2-frequency-swap-v1",
+    "json_records": 3,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 1
+  },
+  {
+    "study": "paper-inputs-bounded-classical-v1",
+    "json_records": 2,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "paper-inputs-classical-spin-groups-v1",
+    "json_records": 5,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "paper-inputs-common-resources-v1",
+    "json_records": 4,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "phase3-analysis",
+    "json_records": 82,
+    "archive_parts": 1,
+    "csv": 3,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "product-space-bound",
+    "json_records": 14,
+    "archive_parts": 1,
+    "csv": 12,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "public-priority-v2",
+    "json_records": 1,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "published-controls-audit-v1",
+    "json_records": 20,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 5,
+    "source": 0
+  },
+  {
+    "study": "qe-metric-identity-v1",
+    "json_records": 1,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "qre-classical-pool-controls-v1",
+    "json_records": 26,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "qre-finite-sampling-v1",
+    "json_records": 176,
+    "archive_parts": 1,
+    "csv": 3,
+    "notes": 1,
+    "source": 0
+  },
+  {
+    "study": "qre-full-workflow-v1",
+    "json_records": 27,
+    "archive_parts": 1,
+    "csv": 1,
+    "notes": 1,
+    "source": 1
+  },
+  {
+    "study": "qualification",
+    "json_records": 7,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "readout-crosscheck",
+    "json_records": 1,
+    "archive_parts": 1,
+    "csv": 1,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "residual-score-identity",
+    "json_records": 1,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "runs",
+    "json_records": 5919,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "score-search-v1",
+    "json_records": 8006,
+    "archive_parts": 3,
+    "csv": 4,
+    "notes": 2,
+    "source": 0
+  },
+  {
+    "study": "score-search-v1-engineering",
+    "json_records": 104,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "score-search-v2",
+    "json_records": 7101,
+    "archive_parts": 9,
+    "csv": 4,
+    "notes": 6,
+    "source": 1
+  },
+  {
+    "study": "sparse-support-audit",
+    "json_records": 1,
+    "archive_parts": 1,
+    "csv": 0,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "spin-budget-crossreadout",
+    "json_records": 1,
+    "archive_parts": 1,
+    "csv": 2,
+    "notes": 0,
+    "source": 0
+  },
+  {
+    "study": "spin-space-diagnostic",
+    "json_records": 1,
+    "archive_parts": 1,
+    "csv": 2,
+    "notes": 0,
+    "source": 0
+  }
+]

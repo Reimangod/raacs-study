@@ -1,0 +1,75 @@
+{
+  "scope": "Measured locally on archived simulator circuits, exact sparse evolution of each list of QE rotations beginning at its archived Hartree–Fock determinant. No amplitude truncation. Times are wall time of four circuit evolutions and support aggregation only, excluding imports, JSON input, construction and CI.",
+  "seeds": [
+    280101,
+    280102,
+    280103
+  ],
+  "cases": {
+    "N2-32-R1p2-P2": {
+      "support_per_circuit": [
+        [
+          21,
+          30,
+          21,
+          30
+        ],
+        [
+          42,
+          69,
+          42,
+          57
+        ],
+        [
+          24,
+          24,
+          24,
+          24
+        ]
+      ],
+      "union": [
+        61,
+        122,
+        48
+      ],
+      "seconds": [
+        0.0102,
+        0.0087,
+        0.0028
+      ]
+    },
+    "FE2S2-40-P2": {
+      "support_per_circuit": [
+        [
+          12,
+          16,
+          12,
+          12
+        ],
+        [
+          12,
+          12,
+          12,
+          8
+        ],
+        [
+          12,
+          10,
+          9,
+          9
+        ]
+      ],
+      "union": [
+        26,
+        23,
+        18
+      ],
+      "seconds": [
+        0.0059,
+        0.0049,
+        0.0048
+      ]
+    }
+  },
+  "source_path": "/LOCAL_STUDY_SOURCES/outputs/paper-aligned-confirmation-2026-10-28/runs/B4-v2/<case>/<seed>/result.json"
+}

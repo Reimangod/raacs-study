@@ -1,0 +1,22 @@
+選択式の違いと今回の比較範囲
+
+対象コード：凍結した software-score-search-v1/native/benchmark/local_sampler_primitives.py のlocal_proposals、およびnative/frontierloop/beam.py のparent_proposals。
+
+RAACSでは、CI係数c_Jから外部配置Iへの項H_IJ c_Jの絶対値を使い、EN重要度 e_I=|r_I|²/max(|E−H_II|,10^-4) を励起経路へ配分する。共通候補を作る段階でHCI型重要度の高い外部配置128個に絞り、次に演算子を32個に絞る。
+
+W_mu = Σ_{I in selected targets} e_I Σ_{J: excitation_between(J,I)=mu} |H_IJ c_J| / Σ_K |H_IK c_K|
+
+その後、親回路の測定配置から求める占有条件の重みgamma_muと資源項C_muを使い、W_mu gamma_mu / C_muで候補を選ぶ。ここでのgammaは位相を含む遷移振幅ではない。
+
+QREの式(4)は、参照状態に生成子を作用させた到達振幅の絶対値でEN重要度を重み付けする。参照状態と残差を定める基準CI状態は、原論文では必ずしも同じではない。
+出典：https://arxiv.org/html/2611.12672v1 式(3)–(4)。
+
+今回のsame_pool_QREは同じQE演算子集合と同じ観測CI状態、同じ分母の下限を使う限定的な対照である。元のQREの相関した参照状態、スピン適合生成子、途中の射影を再現していない。またWは上位128外部配置を使うのに対し、この対照は返された全外部配置を和に含める。従って「同じ演算子集合」は「全ての内部条件が原論文どおり」も「同じ外部配置リスト」も意味しない。
+
+target-scope-diagnostic.jsonでは、2本の固定した探索軌跡の58親状態について、この外部配置リストの差を切り分けた。今回の対象ではリストを揃えてもQRE型スコアの値は変わらなかった。一方、同じ外部配置上でもWとの上位2演算子の集合はBeH2の20/29状態、H6の12/29状態で異なった。これは数式が異なるという証拠であり、58個の独立な性能試験ではない。
+
+HF一配置の場合に両者が一致する検証は residual-score-identity/results.json にある。多配置参照で異なることは、既存の選択式の単なる表記変更ではないことを支持する。しかし、他の全先行研究に同じ配分則がないことや、有用な改善を生むことまでは証明しない。
+
+別のincremental-proposals-v1診断では、既存回路の測定配置を固定した古典CI基準へ追加し、ENとCEN2で採用し直した。CEN2はQREの式(S7)–(S10)の2回の符号付き伝播を用いた。これもQRE回路全体との比較ではない。古典候補を全列挙した場合の対照を含め、打切りの効果を検証した。
+
+公開時点：public-priority-audit.json。GitHubは2026年10月31日のリリース時刻を返すが、その本文はprivate preparation releaseと説明している。現在のpublic属性と過去の公開時点は別であり、QRE v1より前の公開を確定したとは扱わない。

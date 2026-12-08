@@ -1,0 +1,98 @@
+[
+  {
+    "case": "H12_R1.2",
+    "seed": "7000",
+    "condition": "8-stage",
+    "unseen_verified": 3,
+    "admitted_verified": 0,
+    "independent_residual_Ha": 4.0044309587063636e-11
+  },
+  {
+    "case": "H12_R1.2",
+    "seed": "7001",
+    "condition": "8-stage",
+    "unseen_verified": 4,
+    "admitted_verified": 0,
+    "independent_residual_Ha": 3.8158756504006595e-11
+  },
+  {
+    "case": "H12_R1.2",
+    "seed": "7002",
+    "condition": "8-stage",
+    "unseen_verified": 5,
+    "admitted_verified": 0,
+    "independent_residual_Ha": 4.09586368871494e-11
+  },
+  {
+    "case": "H12_R1.2",
+    "seed": "7000",
+    "condition": "cpu60",
+    "unseen_verified": 3,
+    "admitted_verified": 0,
+    "independent_residual_Ha": 4.0044309587063636e-11
+  },
+  {
+    "case": "H12_R1.2",
+    "seed": "7001",
+    "condition": "cpu60",
+    "unseen_verified": 4,
+    "admitted_verified": 0,
+    "independent_residual_Ha": 3.8158756504006595e-11
+  },
+  {
+    "case": "H12_R1.2",
+    "seed": "7002",
+    "condition": "cpu60",
+    "unseen_verified": 5,
+    "admitted_verified": 0,
+    "independent_residual_Ha": 4.09586368871494e-11
+  },
+  {
+    "case": "H12_R1.8",
+    "seed": "7000",
+    "condition": "8-stage",
+    "unseen_verified": 29,
+    "admitted_verified": 7,
+    "independent_residual_Ha": 1.067446467720795e-11
+  },
+  {
+    "case": "H12_R1.8",
+    "seed": "7001",
+    "condition": "8-stage",
+    "unseen_verified": 4,
+    "admitted_verified": 0,
+    "independent_residual_Ha": 1.7036365089640502e-11
+  },
+  {
+    "case": "H12_R1.8",
+    "seed": "7002",
+    "condition": "8-stage",
+    "unseen_verified": 0,
+    "admitted_verified": 0,
+    "independent_residual_Ha": 2.1162633808590406e-11
+  },
+  {
+    "case": "H12_R1.8",
+    "seed": "7000",
+    "condition": "cpu60",
+    "unseen_verified": 0,
+    "admitted_verified": 0,
+    "independent_residual_Ha": 2.3170851676816176e-11
+  },
+  {
+    "case": "H12_R1.8",
+    "seed": "7001",
+    "condition": "cpu60",
+    "unseen_verified": 1,
+    "admitted_verified": 0,
+    "independent_residual_Ha": 1.866705191796935e-11
+  },
+  {
+    "case": "H12_R1.8",
+    "seed": "7002",
+    "condition": "cpu60",
+    "unseen_verified": 0,
+    "admitted_verified": 0,
+    "independent_residual_Ha": 2.1162633808590406e-11
+  }
+]

@@ -1,0 +1,2522 @@
+[
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 0,
+    "shots": 85120,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 0,
+    "shots": 32768,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 0,
+    "shots": 16384,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 0,
+    "shots": 4096,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 1,
+    "shots": 85120,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 1,
+    "shots": 32768,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 1,
+    "shots": 16384,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 1,
+    "shots": 4096,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 2,
+    "shots": 85120,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 2,
+    "shots": 32768,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 2,
+    "shots": 16384,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 2,
+    "shots": 4096,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 3,
+    "shots": 85120,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 3,
+    "shots": 32768,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 3,
+    "shots": 16384,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 3,
+    "shots": 4096,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 4,
+    "shots": 85120,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 4,
+    "shots": 32768,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 4,
+    "shots": 16384,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 4,
+    "shots": 4096,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 5,
+    "shots": 85120,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 5,
+    "shots": 32768,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 5,
+    "shots": 16384,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 5,
+    "shots": 4096,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 6,
+    "shots": 85120,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 6,
+    "shots": 32768,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 6,
+    "shots": 16384,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 6,
+    "shots": 4096,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 7,
+    "shots": 85120,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 7,
+    "shots": 32768,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 7,
+    "shots": 16384,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 7,
+    "shots": 4096,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 8,
+    "shots": 85120,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 8,
+    "shots": 32768,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 8,
+    "shots": 16384,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 8,
+    "shots": 4096,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 9,
+    "shots": 85120,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 9,
+    "shots": 32768,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 9,
+    "shots": 16384,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280101",
+    "rep": 9,
+    "shots": 4096,
+    "error_mHa": 135.44878838801822
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 0,
+    "shots": 85120,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 0,
+    "shots": 32768,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 0,
+    "shots": 16384,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 0,
+    "shots": 4096,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 1,
+    "shots": 85120,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 1,
+    "shots": 32768,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 1,
+    "shots": 16384,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 1,
+    "shots": 4096,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 2,
+    "shots": 85120,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 2,
+    "shots": 32768,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 2,
+    "shots": 16384,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 2,
+    "shots": 4096,
+    "error_mHa": 136.51093648219614
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 3,
+    "shots": 85120,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 3,
+    "shots": 32768,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 3,
+    "shots": 16384,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 3,
+    "shots": 4096,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 4,
+    "shots": 85120,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 4,
+    "shots": 32768,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 4,
+    "shots": 16384,
+    "error_mHa": 136.51093648219614
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 4,
+    "shots": 4096,
+    "error_mHa": 136.51093648219614
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 5,
+    "shots": 85120,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 5,
+    "shots": 32768,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 5,
+    "shots": 16384,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 5,
+    "shots": 4096,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 6,
+    "shots": 85120,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 6,
+    "shots": 32768,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 6,
+    "shots": 16384,
+    "error_mHa": 136.51093648219614
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 6,
+    "shots": 4096,
+    "error_mHa": 136.51093648219614
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 7,
+    "shots": 85120,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 7,
+    "shots": 32768,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 7,
+    "shots": 16384,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 7,
+    "shots": 4096,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 8,
+    "shots": 85120,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 8,
+    "shots": 32768,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 8,
+    "shots": 16384,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 8,
+    "shots": 4096,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 9,
+    "shots": 85120,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 9,
+    "shots": 32768,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 9,
+    "shots": 16384,
+    "error_mHa": 135.363385822572
+  },
+  {
+    "method": "B4",
+    "source": "280102",
+    "rep": 9,
+    "shots": 4096,
+    "error_mHa": 136.51093648219614
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 0,
+    "shots": 85120,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 0,
+    "shots": 32768,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 0,
+    "shots": 16384,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 0,
+    "shots": 4096,
+    "error_mHa": 134.0632645871409
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 1,
+    "shots": 85120,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 1,
+    "shots": 32768,
+    "error_mHa": 134.0632645871409
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 1,
+    "shots": 16384,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 1,
+    "shots": 4096,
+    "error_mHa": 134.0632645871409
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 2,
+    "shots": 85120,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 2,
+    "shots": 32768,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 2,
+    "shots": 16384,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 2,
+    "shots": 4096,
+    "error_mHa": 137.33934028634565
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 3,
+    "shots": 85120,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 3,
+    "shots": 32768,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 3,
+    "shots": 16384,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 3,
+    "shots": 4096,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 4,
+    "shots": 85120,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 4,
+    "shots": 32768,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 4,
+    "shots": 16384,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 4,
+    "shots": 4096,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 5,
+    "shots": 85120,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 5,
+    "shots": 32768,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 5,
+    "shots": 16384,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 5,
+    "shots": 4096,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 6,
+    "shots": 85120,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 6,
+    "shots": 32768,
+    "error_mHa": 134.0632645871409
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 6,
+    "shots": 16384,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 6,
+    "shots": 4096,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 7,
+    "shots": 85120,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 7,
+    "shots": 32768,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 7,
+    "shots": 16384,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 7,
+    "shots": 4096,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 8,
+    "shots": 85120,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 8,
+    "shots": 32768,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 8,
+    "shots": 16384,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 8,
+    "shots": 4096,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 9,
+    "shots": 85120,
+    "error_mHa": 134.89025386137143
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 9,
+    "shots": 32768,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 9,
+    "shots": 16384,
+    "error_mHa": 135.79163812865147
+  },
+  {
+    "method": "B4",
+    "source": "280103",
+    "rep": 9,
+    "shots": 4096,
+    "error_mHa": 137.33934028634565
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 0,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 0,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 0,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 0,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 1,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 1,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 1,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 1,
+    "shots": 4096,
+    "error_mHa": 169.53879324189813
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 2,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 2,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 2,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 2,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 3,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 3,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 3,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 3,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 4,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 4,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 4,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 4,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 5,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 5,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 5,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 5,
+    "shots": 4096,
+    "error_mHa": 192.89498137024452
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 6,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 6,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 6,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 6,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 7,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 7,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 7,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 7,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 8,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 8,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 8,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 8,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 9,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 9,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 9,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280101",
+    "rep": 9,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 0,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 0,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 0,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 0,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 1,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 1,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 1,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 1,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 2,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 2,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 2,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 2,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 3,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 3,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 3,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 3,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 4,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 4,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 4,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 4,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 5,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 5,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 5,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 5,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 6,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 6,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 6,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 6,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 7,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 7,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 7,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 7,
+    "shots": 4096,
+    "error_mHa": 192.8949813702161
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 8,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 8,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 8,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 8,
+    "shots": 4096,
+    "error_mHa": 169.53879324189813
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 9,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 9,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 9,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280102",
+    "rep": 9,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 0,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 0,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 0,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 0,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 1,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 1,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 1,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 1,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 2,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 2,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 2,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 2,
+    "shots": 4096,
+    "error_mHa": 192.8949813702161
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 3,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 3,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 3,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 3,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 4,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 4,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 4,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 4,
+    "shots": 4096,
+    "error_mHa": 192.89498137024452
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 5,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 5,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 5,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 5,
+    "shots": 4096,
+    "error_mHa": 169.41337776260923
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 6,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 6,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 6,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 6,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 7,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 7,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 7,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 7,
+    "shots": 4096,
+    "error_mHa": 192.89498137024452
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 8,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 8,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 8,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 8,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 9,
+    "shots": 85120,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 9,
+    "shots": 32768,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 9,
+    "shots": 16384,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ1",
+    "source": "280103",
+    "rep": 9,
+    "shots": 4096,
+    "error_mHa": 172.27501819398583
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 0,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 0,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 0,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 0,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 1,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 1,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 1,
+    "shots": 16384,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 1,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 2,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 2,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 2,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 2,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 3,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 3,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 3,
+    "shots": 16384,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 3,
+    "shots": 4096,
+    "error_mHa": 192.89498137024452
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 4,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 4,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 4,
+    "shots": 16384,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 4,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 5,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 5,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 5,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 5,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 6,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 6,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 6,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 6,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 7,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 7,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 7,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 7,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 8,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 8,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 8,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 8,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 9,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 9,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 9,
+    "shots": 16384,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280101",
+    "rep": 9,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 0,
+    "shots": 85120,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 0,
+    "shots": 32768,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 0,
+    "shots": 16384,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 0,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 1,
+    "shots": 85120,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 1,
+    "shots": 32768,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 1,
+    "shots": 16384,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 1,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 2,
+    "shots": 85120,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 2,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 2,
+    "shots": 16384,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 2,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 3,
+    "shots": 85120,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 3,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 3,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 3,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 4,
+    "shots": 85120,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 4,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 4,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 4,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 5,
+    "shots": 85120,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 5,
+    "shots": 32768,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 5,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 5,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 6,
+    "shots": 85120,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 6,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 6,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 6,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 7,
+    "shots": 85120,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 7,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 7,
+    "shots": 16384,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 7,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 8,
+    "shots": 85120,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 8,
+    "shots": 32768,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 8,
+    "shots": 16384,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 8,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 9,
+    "shots": 85120,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 9,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 9,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280102",
+    "rep": 9,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 0,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 0,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 0,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 0,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 1,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 1,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 1,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 1,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 2,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 2,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 2,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 2,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 3,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 3,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 3,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 3,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 4,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 4,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 4,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 4,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 5,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 5,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 5,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 5,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 6,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 6,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 6,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 6,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 7,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 7,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 7,
+    "shots": 16384,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 7,
+    "shots": 4096,
+    "error_mHa": 191.98689557528326
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 8,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 8,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 8,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 8,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 9,
+    "shots": 85120,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 9,
+    "shots": 32768,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 9,
+    "shots": 16384,
+    "error_mHa": 191.98689557529747
+  },
+  {
+    "method": "LUCJ2",
+    "source": "280103",
+    "rep": 9,
+    "shots": 4096,
+    "error_mHa": 191.98689557529747
+  }
+]

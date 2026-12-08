@@ -1,0 +1,39 @@
+{
+  "knapsack_bruteforce_checks": 50,
+  "rows": [
+    {
+      "D_cap": 16,
+      "actual_d": 16,
+      "case": "BeH2_R2.5",
+      "independent_energy_error_Ha": 1.0658141036401503e-14,
+      "singlet_dimension": 10,
+      "spin_leakage": 0.0
+    },
+    {
+      "D_cap": 64,
+      "actual_d": 64,
+      "case": "BeH2_R2.5",
+      "independent_energy_error_Ha": 0.0,
+      "singlet_dimension": 33,
+      "spin_leakage": 0.0
+    },
+    {
+      "D_cap": 16,
+      "actual_d": 16,
+      "case": "H6_R2.2",
+      "independent_energy_error_Ha": 2.220446049250313e-15,
+      "singlet_dimension": 11,
+      "spin_leakage": 0.0
+    },
+    {
+      "D_cap": 64,
+      "actual_d": 64,
+      "case": "H6_R2.2",
+      "independent_energy_error_Ha": 8.881784197001252e-16,
+      "singlet_dimension": 33,
+      "spin_leakage": 0.0
+    }
+  ],
+  "selection": "frequency only, spin-complete bundles, HF forced, maximum total D cap; underfill retained",
+  "status": "PASSED"
+}

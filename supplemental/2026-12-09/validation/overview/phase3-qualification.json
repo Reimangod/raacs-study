@@ -1,0 +1,42 @@
+{
+  "rows": [
+    {
+      "D": 16,
+      "actual_d": 16,
+      "all_stage_routes_passed": true,
+      "case": "BeH2_R2.5",
+      "full_spin_residual": 0.0,
+      "independent_energy_difference_Ha": 1.7763568394002505e-15,
+      "singlet_dimension": 2
+    },
+    {
+      "D": 64,
+      "actual_d": 64,
+      "all_stage_routes_passed": true,
+      "case": "BeH2_R2.5",
+      "full_spin_residual": 0.0,
+      "independent_energy_difference_Ha": 7.105427357601002e-15,
+      "singlet_dimension": 9
+    },
+    {
+      "D": 16,
+      "actual_d": 16,
+      "all_stage_routes_passed": true,
+      "case": "H6_R2.2",
+      "full_spin_residual": 0.0,
+      "independent_energy_difference_Ha": 4.440892098500626e-16,
+      "singlet_dimension": 2
+    },
+    {
+      "D": 64,
+      "actual_d": 64,
+      "all_stage_routes_passed": true,
+      "case": "H6_R2.2",
+      "full_spin_residual": 0.0,
+      "independent_energy_difference_Ha": 4.440892098500626e-16,
+      "singlet_dimension": 8
+    }
+  ],
+  "scope": "independent archived H/OpenFermion S2 and every stage routing; no FCI-guided selection",
+  "status": "PASSED"
+}

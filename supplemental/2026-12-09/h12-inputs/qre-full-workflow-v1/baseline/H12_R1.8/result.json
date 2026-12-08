@@ -1,0 +1,70 @@
+{
+  "CPU_seconds": 20.875311,
+  "D": 14463,
+  "baseline_sha256": "347df71e980196456f34760c69bb76ad702590a9cc4f9ba63d633018066d4639",
+  "case": "H12_R1.8",
+  "counter": {
+    "connection_entries_examined": 74536182,
+    "sparse_matrix_builds": 4
+  },
+  "coupling_floor_Ha": 1e-12,
+  "energy_Ha": -5.655076932590932,
+  "epsilon_Ha": 0.0023,
+  "final_eigen_residual": 2.466932148318553e-12,
+  "history": [
+    {
+      "D": 798,
+      "H_nonzeros": 64520,
+      "energy_Ha": -5.325785805538097,
+      "residual": 5.000228631520408e-14,
+      "singlet_dimension": 293,
+      "spin_complete_additions": 10839,
+      "step": 0,
+      "threshold_qualified": 4099,
+      "wall_seconds": 0.7114354170043953
+    },
+    {
+      "D": 11637,
+      "H_nonzeros": 2114849,
+      "energy_Ha": -5.642716891634553,
+      "residual": 1.1758561001988227e-11,
+      "singlet_dimension": 3326,
+      "spin_complete_additions": 2464,
+      "step": 1,
+      "threshold_qualified": 532,
+      "wall_seconds": 6.42632104200311
+    },
+    {
+      "D": 14101,
+      "H_nonzeros": 2724549,
+      "energy_Ha": -5.654655364969374,
+      "residual": 1.0225158265536615e-11,
+      "singlet_dimension": 4014,
+      "spin_complete_additions": 362,
+      "step": 2,
+      "threshold_qualified": 90,
+      "wall_seconds": 13.407595124968793
+    },
+    {
+      "D": 14463,
+      "H_nonzeros": 2825811,
+      "energy_Ha": -5.655076932590932,
+      "residual": 2.466932148318553e-12,
+      "singlet_dimension": 4124,
+      "spin_complete_additions": 0,
+      "step": 3,
+      "threshold_qualified": 0,
+      "wall_seconds": 20.59828658401966
+    }
+  ],
+  "no_FCI_information_used": true,
+  "physical_sha256": "8a3291ffab8130295227da644c7c2d642ee9889803ffacbcb5156410b6516cfb",
+  "reference_dimension": 798,
+  "reference_preparation": "truncated centered reduced-CAS support",
+  "scientific_D_cap": null,
+  "singlet_dimension": 4124,
+  "source_sha256": "0f2bdce1efee2fddccee0fa9cb4934ec4e87ee6f46c00fb15ed33534fdfc8d10",
+  "status": "COMPLETED",
+  "stop": "NEW_ADDITIONS_LESS_THAN_ONE_PERCENT_RETAINED",
+  "wall_seconds": 21.016516916977707
+}

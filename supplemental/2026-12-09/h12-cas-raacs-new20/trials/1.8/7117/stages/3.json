@@ -1,0 +1,34 @@
+{
+  "best_bank_ids": [
+    "0bdb07140ff68fe3a855cc9acd04f804fcdd4382fb3d1dba4bca90dc03204c3e",
+    "41d29d288ee1cef106ac52d7827927aee47b21b803fea13a29f7853b556b15e8",
+    "6779a61426f1156f10f8508dd6eea76475e1f99a25b04a373f45112d974d406f",
+    "aaa5726117167f77b79a27e365f27c7fe6f2509fd61c4664921a18937f321112"
+  ],
+  "best_pilot_energy_Ha": -5.310390728581774,
+  "candidates_measured": 32,
+  "completed": true,
+  "construction_CPU_seconds": 58.10561,
+  "depth": 3,
+  "frontier_energy_Ha": -5.310390728581774,
+  "frontier_ids": [
+    "1f07cb498ffc5b3ee97831d955ebdf37d4749f661594695009a4f21bd41844f6",
+    "5de9bb535bd794f44024f92ee77b42b56f4a1a568c9ea658a02642d2f0074a50",
+    "6f954c4ab48bdca85c8e5228f3cb0a2587b769e71bba186638510c38fdac11e9",
+    "9f6c1323042316913242430210eb9342b2e1c174d167f47e0b63b1ecfae35206"
+  ],
+  "pilot_used": 4640,
+  "preselected": 8,
+  "proposal_scope": {
+    "FCI_used": false,
+    "classical_proposal_targets_are_not_quantum_observations": true,
+    "full_pool_constructed": false,
+    "intruder_count": 0,
+    "near_zero_denominators": 0,
+    "residual_scope": "partial_due_to_parent_cap_or_coupling_screen",
+    "returned_external_targets": 4480,
+    "returned_operator_candidates": 32,
+    "screened_targets_considered": 128,
+    "unique_local_operator_patterns": 475
+  }
+}

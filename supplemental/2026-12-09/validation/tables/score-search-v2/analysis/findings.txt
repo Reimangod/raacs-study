@@ -1,0 +1,59 @@
+D128・1回路・全演算子候補の選択基準比較
+
+560独立構成。既存2系×7規則×2候補生成×20構成。実装確認28構成は解析から除外。
+参照CI・候補評価・最終評価は全てスピン補完後D128上限、厳密な一重項。原RAACSの改変版。
+全候補は570局所QE、親・外部配置・演算子個数の打切りなし。結合要素のしきい値1e-12は残す。
+従来候補は親ごと128結合、外部配置128、演算子32の上限。全条件でgamma>0の適用条件を共通にする。
+各10万モデル測定、候補評価64回まで、回路長8まで。実機測定は0。
+平均差の95%区間は未補正、検定は38比較へのHolm補正。独立構成として解析し、対応付き解析はしない。
+
+BeH2_R2.5：平均誤差 ± 標準偏差（mHa）
+W gamma / C: 従来候補 11.948644 ± 0.841602; 全候補 11.720201 ± 0.906464
+W / C: 従来候補 11.873569 ± 0.000000; 全候補 11.873569 ± 0.000000
+W gamma: 従来候補 13.518556 ± 4.080241; 全候補 13.520358 ± 3.486184
+W only: 従来候補 6.745937 ± 2.218264; 全候補 6.273331 ± 2.326571
+CI gradient: 従来候補 8.627963 ± 1.962196; 全候補 9.462404 ± 1.976257
+QRE-like score: 従来候補 8.721463 ± 2.743053; 全候補 8.166165 ± 1.707971
+Random: 従来候補 24.166200 ± 12.469513; 全候補 150.080815 ± 31.312558
+
+H6_R2.2：平均誤差 ± 標準偏差（mHa）
+W gamma / C: 従来候補 55.319475 ± 41.047671; 全候補 85.583014 ± 38.710334
+W / C: 従来候補 11.040841 ± 15.756242; 全候補 12.479755 ± 28.000551
+W gamma: 従来候補 66.556841 ± 36.438398; 全候補 60.184277 ± 37.487701
+W only: 従来候補 6.649883 ± 0.094655; 全候補 9.226603 ± 15.088859
+CI gradient: 従来候補 6.606221 ± 0.087123; 全候補 9.411547 ± 18.415215
+QRE-like score: 従来候補 9.991726 ± 15.288251; 全候補 5.669512 ± 0.632980
+Random: 従来候補 224.371616 ± 73.182552; 全候補 406.293851 ± 70.744696
+
+38比較のうちHolm補正後p<0.05の比較（負値は左側の条件の誤差が小さい）：
+BeH2_R2.5 / full_score_minus_alternative / bounded / residual: 差 5.202706 mHa, 95%区間 [4.155592, 6.179990], Holm p=0.00189991
+BeH2_R2.5 / full_score_minus_alternative / bounded / CIgradient: 差 3.320681 mHa, 95%区間 [2.394293, 4.184349], Holm p=0.00189991
+BeH2_R2.5 / full_score_minus_alternative / bounded / same_pool_QRE: 差 3.227180 mHa, 95%区間 [1.953180, 4.417678], Holm p=0.00299985
+BeH2_R2.5 / full_score_minus_alternative / bounded / random: 差 -12.217557 mHa, 95%区間 [-17.981183, -7.557597], Holm p=0.00189991
+BeH2_R2.5 / full_score_minus_alternative / full / residual: 差 5.446870 mHa, 95%区間 [4.372016, 6.518075], Holm p=0.00189991
+BeH2_R2.5 / full_score_minus_alternative / full / CIgradient: 差 2.257797 mHa, 95%区間 [1.307681, 3.177537], Holm p=0.0020999
+BeH2_R2.5 / full_score_minus_alternative / full / same_pool_QRE: 差 3.554036 mHa, 95%区間 [2.735039, 4.376749], Holm p=0.00189991
+BeH2_R2.5 / full_score_minus_alternative / full / random: 差 -138.360614 mHa, 95%区間 [-150.695883, -123.767007], Holm p=0.00189991
+BeH2_R2.5 / full_pool_minus_bounded / contrast / random: 差 125.914615 mHa, 95%区間 [110.750982, 139.449018], Holm p=0.00189991
+H6_R2.2 / full_score_minus_alternative / bounded / noactivation: 差 44.278634 mHa, 95%区間 [25.482168, 62.918172], Holm p=0.00539973
+H6_R2.2 / full_score_minus_alternative / bounded / residual: 差 48.669591 mHa, 95%区間 [31.152891, 66.043554], Holm p=0.00189991
+H6_R2.2 / full_score_minus_alternative / bounded / CIgradient: 差 48.713253 mHa, 95%区間 [31.379063, 66.339352], Holm p=0.00189991
+H6_R2.2 / full_score_minus_alternative / bounded / same_pool_QRE: 差 45.327748 mHa, 95%区間 [26.719615, 64.055591], Holm p=0.00299985
+H6_R2.2 / full_score_minus_alternative / bounded / random: 差 -169.052141 mHa, 95%区間 [-205.097889, -133.500170], Holm p=0.00189991
+H6_R2.2 / full_score_minus_alternative / full / noactivation: 差 73.103259 mHa, 95%区間 [51.475896, 92.636201], Holm p=0.00189991
+H6_R2.2 / full_score_minus_alternative / full / residual: 差 76.356411 mHa, 95%区間 [58.432897, 93.896544], Holm p=0.00189991
+H6_R2.2 / full_score_minus_alternative / full / CIgradient: 差 76.171467 mHa, 95%区間 [57.308309, 94.055785], Holm p=0.00189991
+H6_R2.2 / full_score_minus_alternative / full / same_pool_QRE: 差 79.913502 mHa, 95%区間 [63.462845, 96.522104], Holm p=0.00189991
+H6_R2.2 / full_score_minus_alternative / full / random: 差 -320.710836 mHa, 95%区間 [-354.184466, -285.804222], Holm p=0.00189991
+H6_R2.2 / full_pool_minus_bounded / contrast / same_pool_QRE: 差 -4.322214 mHa, 95%区間 [-11.295850, -0.683020], Holm p=0.00189991
+H6_R2.2 / full_pool_minus_bounded / contrast / random: 差 181.922234 mHa, 95%区間 [137.573954, 225.383851], Holm p=0.00189991
+
+停止理由：{"CANDIDATE_CAP": 560}
+構成時間が完全に得られない復旧系列はCPU平均から除外し、CPU_timing_valid_trialsに有効件数を記録する。エネルギーと測定数からは除外しない。
+数値検算の許容差1e-8 Ha（1e-5 mHa）以内の差は、p値だけで数値的な改善と解釈しない。
+途中の候補評価数・実際のCI次元・全乱数試行はtrials.csvに保存。
+過去のD64/K4実験から参照CIのスピン規則も変更しているので、過去との差をDまたはK単独の効果には帰さない。
+全候補と従来候補の差には複数の打切り変更が含まれる。独立した打切り診断は別に必要。
+本比較は式の条件付き効果を調べる。QRE原法、反復古典法、未使用分子、量子優位性との比較を完了したものではない。
+ADAPT-QSCI: https://arxiv.org/html/2311.01105v2
+QRE: https://arxiv.org/html/2611.12672v1

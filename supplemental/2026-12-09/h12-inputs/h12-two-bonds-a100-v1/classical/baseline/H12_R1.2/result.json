@@ -1,0 +1,70 @@
+{
+  "CPU_seconds": 14.394029,
+  "D": 3703,
+  "baseline_sha256": "8039cc15c65d599c19065549fc795984c593a48a3ac0d7d2c6e59d75f46e096e",
+  "case": "H12_R1.2",
+  "counter": {
+    "connection_entries_examined": 26311914,
+    "sparse_matrix_builds": 5
+  },
+  "coupling_floor_Ha": 1e-12,
+  "energy_Ha": -6.2749788064063585,
+  "epsilon_Ha": 0.0023,
+  "final_eigen_residual": 2.6753057905851516e-14,
+  "history": [
+    {
+      "D": 185,
+      "H_nonzeros": 7643,
+      "energy_Ha": -6.1549706367570804,
+      "residual": 3.940652617135758e-15,
+      "singlet_dimension": 82,
+      "spin_complete_additions": 3098,
+      "step": 0,
+      "threshold_qualified": 1502,
+      "wall_seconds": 0.27661150007043034
+    },
+    {
+      "D": 3283,
+      "H_nonzeros": 424557,
+      "energy_Ha": -6.273996863251546,
+      "residual": 1.6151235148580358e-12,
+      "singlet_dimension": 1073,
+      "spin_complete_additions": 336,
+      "step": 1,
+      "threshold_qualified": 54,
+      "wall_seconds": 3.4703957920428365
+    },
+    {
+      "D": 3619,
+      "H_nonzeros": 479815,
+      "energy_Ha": -6.2748546260427895,
+      "residual": 1.4697234339718929e-13,
+      "singlet_dimension": 1160,
+      "spin_complete_additions": 64,
+      "step": 2,
+      "threshold_qualified": 12,
+      "wall_seconds": 6.880252292030491
+    },
+    {
+      "D": 3683,
+      "H_nonzeros": 489147,
+      "energy_Ha": -6.274950775111899,
+      "residual": 3.0420388821159664e-14,
+      "singlet_dimension": 1178,
+      "spin_complete_additions": 20,
+      "step": 3,
+      "threshold_qualified": 2,
+      "wall_seconds": 10.951216459041461
+    }
+  ],
+  "no_FCI_information_used": true,
+  "physical_sha256": "6f2e65c30360a94f203c089aaf6db95faa01181b6bf9044965f8139900444c06",
+  "reference_dimension": 185,
+  "reference_preparation": "truncated centered reduced-CAS support",
+  "scientific_D_cap": null,
+  "singlet_dimension": 1183,
+  "source_sha256": "0f2bdce1efee2fddccee0fa9cb4934ec4e87ee6f46c00fb15ed33534fdfc8d10",
+  "status": "COMPLETED",
+  "stop": "NEW_ADDITIONS_LESS_THAN_ONE_PERCENT_RETAINED",
+  "wall_seconds": 14.97127654205542
+}
