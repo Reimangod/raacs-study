@@ -1,0 +1,26 @@
+{
+  "actual_QPU_shots": 0,
+  "candidate_D": 33587,
+  "cost_scope": "Full sector PySCF contractions for candidate scores; not an optimized/runtime-matched HCI implementation",
+  "name": "7000-all",
+  "pool_sha256": "fe1bbc1191de07a7899092b4f8b7ab07567ee9ac5be5f7448b6f0ed37001a862",
+  "results": [
+    {
+      "D": 20000,
+      "eigen_residual": 1.0683012481915846e-11,
+      "energy_Ha": -5.70386326188566,
+      "final_H_nonzeros": 3637844,
+      "gain_over_baseline_mHa": 48.78632929472815,
+      "independent_energy_error_Ha": 3.552713678800501e-15,
+      "independent_residual_Ha": 1.067446467720795e-11,
+      "rule": "CEN2",
+      "singlet_dimension": 5236,
+      "spin_square": -7.549516567451064e-15
+    }
+  ],
+  "score_wall_seconds": 1.2886934169800952,
+  "status": "COMPLETED",
+  "target_FCI_used": false,
+  "total_CPU_seconds": 20.600655999999997,
+  "total_wall_seconds": 23.320463874959387
+}
