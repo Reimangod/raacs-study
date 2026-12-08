@@ -90,3 +90,7 @@ The original full archive is preserved in the fixed
 [data-v0.1.0 release](https://github.com/Reimangod/raacs-study/releases/tag/data-v0.1.0).
 Its broader redistribution review is incomplete; this cleanup does not change
 repository visibility or authorize public redistribution of those attachments.
+
+## H₁₂ supplementary experiments
+
+The H₁₂ study compares RAACS, QRE and count-matched classical candidate selection on the same Hamiltonian. Trial-level results, reproduction commands and numerical data are indexed in the [experiment guide](experiments/h12-candidate-selection/README.md).

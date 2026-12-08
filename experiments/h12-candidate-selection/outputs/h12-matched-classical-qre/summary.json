@@ -1,0 +1,720 @@
+{
+  "RAACS": {
+    "source": {
+      "K": {
+        "mean": 1501.0,
+        "median": 1427.5,
+        "min": 533.0,
+        "max": 2621.0
+      },
+      "admitted": {
+        "mean": 466.45,
+        "median": 481.0,
+        "min": 119.0,
+        "max": 799.0
+      },
+      "tested_admitted": {
+        "mean": 438.45,
+        "median": 429.5,
+        "min": 119.0,
+        "max": 729.0
+      },
+      "gain_mHa": {
+        "mean": 12.129086263437117,
+        "median": 12.448418391209692,
+        "min": 4.631168065817093,
+        "max": 21.45175653002962
+      },
+      "direct_tested_original": {
+        "mean": 185.1,
+        "median": 193.5,
+        "min": 67.0,
+        "max": 340.0
+      },
+      "direct_tested_source_target": {
+        "mean": 56.95,
+        "median": 61.0,
+        "min": 21.0,
+        "max": 113.0
+      },
+      "source_target_in_pool": {
+        "mean": 56.95,
+        "median": 61.0,
+        "min": 21.0,
+        "max": 113.0
+      },
+      "source_target_in_final": {
+        "mean": 56.95,
+        "median": 61.0,
+        "min": 21.0,
+        "max": 113.0
+      },
+      "direct_tested_in_final": {
+        "mean": 56.95,
+        "median": 61.0,
+        "min": 21.0,
+        "max": 113.0
+      },
+      "valid_source_shots": {
+        "mean": 10000.0,
+        "median": 10000.0,
+        "min": 10000.0,
+        "max": 10000.0
+      }
+    },
+    "HCI-next": {
+      "K": {
+        "mean": 1501.0,
+        "median": 1427.5,
+        "min": 533.0,
+        "max": 2621.0
+      },
+      "admitted": {
+        "mean": 2.3,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 21.0
+      },
+      "tested_admitted": {
+        "mean": 2.3,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 21.0
+      },
+      "gain_mHa": {
+        "mean": 0.03430676329743143,
+        "median": -2.6645352591003757e-12,
+        "min": -2.6645352591003757e-12,
+        "max": 0.12119581212743924
+      },
+      "direct_tested_original": {
+        "mean": 185.1,
+        "median": 193.5,
+        "min": 67.0,
+        "max": 340.0
+      },
+      "direct_tested_source_target": {
+        "mean": 56.95,
+        "median": 61.0,
+        "min": 21.0,
+        "max": 113.0
+      },
+      "source_target_in_pool": {
+        "mean": 0.2,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "source_target_in_final": {
+        "mean": 0.2,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "direct_tested_in_final": {
+        "mean": 0.2,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "valid_source_shots": {
+        "mean": 10000.0,
+        "median": 10000.0,
+        "min": 10000.0,
+        "max": 10000.0
+      }
+    },
+    "random": {
+      "K": {
+        "mean": 1501.0,
+        "median": 1427.5,
+        "min": 533.0,
+        "max": 2621.0
+      },
+      "admitted": {
+        "mean": 10.690000000000001,
+        "median": 6.4,
+        "min": 0.2,
+        "max": 30.6
+      },
+      "tested_admitted": {
+        "mean": 10.690000000000001,
+        "median": 6.4,
+        "min": 0.2,
+        "max": 30.6
+      },
+      "gain_mHa": {
+        "mean": 0.12860962589803293,
+        "median": 0.12312830392486873,
+        "min": 0.0020483765760914707,
+        "max": 0.3231833095568959
+      },
+      "direct_tested_original": {
+        "mean": 185.1,
+        "median": 193.5,
+        "min": 67.0,
+        "max": 340.0
+      },
+      "direct_tested_source_target": {
+        "mean": 56.95,
+        "median": 61.0,
+        "min": 21.0,
+        "max": 113.0
+      },
+      "source_target_in_pool": {
+        "mean": 0.42000000000000004,
+        "median": 0.4,
+        "min": 0.0,
+        "max": 1.8
+      },
+      "source_target_in_final": {
+        "mean": 0.38,
+        "median": 0.30000000000000004,
+        "min": 0.0,
+        "max": 1.8
+      },
+      "direct_tested_in_final": {
+        "mean": 0.41,
+        "median": 0.4,
+        "min": 0.0,
+        "max": 2.2
+      },
+      "valid_source_shots": {
+        "mean": 10000.0,
+        "median": 10000.0,
+        "min": 10000.0,
+        "max": 10000.0
+      }
+    },
+    "head-to-head": {
+      "K": {
+        "mean": 1501.0,
+        "median": 1427.5,
+        "min": 533.0,
+        "max": 2621.0
+      },
+      "admitted": {
+        "mean": 466.45,
+        "median": 481.0,
+        "min": 119.0,
+        "max": 799.0
+      },
+      "tested_admitted": {
+        "mean": 438.45,
+        "median": 429.5,
+        "min": 119.0,
+        "max": 729.0
+      },
+      "gain_mHa": {
+        "mean": 12.129086263437117,
+        "median": 12.448418391209692,
+        "min": 4.631168065817093,
+        "max": 21.45175653002962
+      },
+      "direct_tested_original": {
+        "mean": 185.1,
+        "median": 193.5,
+        "min": 67.0,
+        "max": 340.0
+      },
+      "direct_tested_source_target": {
+        "mean": 56.95,
+        "median": 61.0,
+        "min": 21.0,
+        "max": 113.0
+      },
+      "source_target_in_pool": {
+        "mean": 56.95,
+        "median": 61.0,
+        "min": 21.0,
+        "max": 113.0
+      },
+      "source_target_in_final": {
+        "mean": 56.95,
+        "median": 61.0,
+        "min": 21.0,
+        "max": 113.0
+      },
+      "direct_tested_in_final": {
+        "mean": 56.95,
+        "median": 61.0,
+        "min": 21.0,
+        "max": 113.0
+      },
+      "valid_source_shots": {
+        "mean": 10000.0,
+        "median": 10000.0,
+        "min": 10000.0,
+        "max": 10000.0
+      }
+    },
+    "versus_HCI-next": {
+      "gain_mHa": {
+        "mean": 12.094779500139687,
+        "median": 12.359582200820451,
+        "min": 4.520226223183599,
+        "max": 21.44152628934126,
+        "wins": 20,
+        "ties": 0
+      },
+      "admitted": {
+        "mean": 464.15,
+        "median": 480.0,
+        "min": 118.0,
+        "max": 779.0,
+        "wins": 20,
+        "ties": 0
+      },
+      "tested_admitted": {
+        "mean": 436.15,
+        "median": 429.5,
+        "min": 118.0,
+        "max": 709.0,
+        "wins": 20,
+        "ties": 0
+      },
+      "recovery_fraction_pooled": 0.003511852502194908,
+      "recovery_pool_fraction_pooled": 0.003511852502194908
+    },
+    "versus_random": {
+      "gain_mHa": {
+        "mean": 12.000476637539084,
+        "median": 12.322405166979067,
+        "min": 4.495500876113923,
+        "max": 21.442787541434605,
+        "wins": 20,
+        "ties": 0
+      },
+      "admitted": {
+        "mean": 455.76000000000005,
+        "median": 475.79999999999995,
+        "min": 102.6,
+        "max": 798.8,
+        "wins": 20,
+        "ties": 0
+      },
+      "tested_admitted": {
+        "mean": 427.76000000000005,
+        "median": 416.29999999999995,
+        "min": 102.6,
+        "max": 728.8,
+        "wins": 20,
+        "ties": 0
+      },
+      "recovery_fraction_pooled": 0.006672519754170325,
+      "recovery_pool_fraction_pooled": 0.007374890254609307
+    }
+  },
+  "QRE": {
+    "source": {
+      "K": {
+        "mean": 3655.55,
+        "median": 3577.0,
+        "min": 3128.0,
+        "max": 4429.0
+      },
+      "admitted": {
+        "mean": 1069.8,
+        "median": 1082.0,
+        "min": 863.0,
+        "max": 1258.0
+      },
+      "tested_admitted": {
+        "mean": 912.25,
+        "median": 899.5,
+        "min": 769.0,
+        "max": 1048.0
+      },
+      "gain_mHa": {
+        "mean": 20.60205874692405,
+        "median": 20.520642676757017,
+        "min": 17.58962274704956,
+        "max": 23.3879675384836
+      },
+      "direct_tested_original": {
+        "mean": 252.5,
+        "median": 252.0,
+        "min": 209.0,
+        "max": 283.0
+      },
+      "direct_tested_source_target": {
+        "mean": 128.9,
+        "median": 128.5,
+        "min": 110.0,
+        "max": 145.0
+      },
+      "source_target_in_pool": {
+        "mean": 128.9,
+        "median": 128.5,
+        "min": 110.0,
+        "max": 145.0
+      },
+      "source_target_in_final": {
+        "mean": 128.9,
+        "median": 128.5,
+        "min": 110.0,
+        "max": 145.0
+      },
+      "direct_tested_in_final": {
+        "mean": 128.9,
+        "median": 128.5,
+        "min": 110.0,
+        "max": 145.0
+      },
+      "valid_source_shots": {
+        "mean": 3387.4,
+        "median": 3391.0,
+        "min": 3302.0,
+        "max": 3496.0
+      }
+    },
+    "HCI-next": {
+      "K": {
+        "mean": 3655.55,
+        "median": 3577.0,
+        "min": 3128.0,
+        "max": 4429.0
+      },
+      "admitted": {
+        "mean": 74.15,
+        "median": 48.0,
+        "min": 41.0,
+        "max": 131.0
+      },
+      "tested_admitted": {
+        "mean": 74.15,
+        "median": 48.0,
+        "min": 41.0,
+        "max": 131.0
+      },
+      "gain_mHa": {
+        "mean": 0.17153952436639308,
+        "median": 0.18081769243671886,
+        "min": 0.048473996304032596,
+        "max": 0.25870579182640796
+      },
+      "direct_tested_original": {
+        "mean": 252.5,
+        "median": 252.0,
+        "min": 209.0,
+        "max": 283.0
+      },
+      "direct_tested_source_target": {
+        "mean": 128.9,
+        "median": 128.5,
+        "min": 110.0,
+        "max": 145.0
+      },
+      "source_target_in_pool": {
+        "mean": 1.05,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 4.0
+      },
+      "source_target_in_final": {
+        "mean": 1.05,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 4.0
+      },
+      "direct_tested_in_final": {
+        "mean": 1.05,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 4.0
+      },
+      "valid_source_shots": {
+        "mean": 3387.4,
+        "median": 3391.0,
+        "min": 3302.0,
+        "max": 3496.0
+      }
+    },
+    "random": {
+      "K": {
+        "mean": 3655.55,
+        "median": 3577.0,
+        "min": 3128.0,
+        "max": 4429.0
+      },
+      "admitted": {
+        "mean": 23.980000000000004,
+        "median": 19.4,
+        "min": 7.4,
+        "max": 51.8
+      },
+      "tested_admitted": {
+        "mean": 23.980000000000004,
+        "median": 19.4,
+        "min": 7.4,
+        "max": 51.8
+      },
+      "gain_mHa": {
+        "mean": 0.3495031503326995,
+        "median": 0.35497790555920616,
+        "min": 0.18805569971913627,
+        "max": 0.5275736268956166
+      },
+      "direct_tested_original": {
+        "mean": 252.5,
+        "median": 252.0,
+        "min": 209.0,
+        "max": 283.0
+      },
+      "direct_tested_source_target": {
+        "mean": 128.9,
+        "median": 128.5,
+        "min": 110.0,
+        "max": 145.0
+      },
+      "source_target_in_pool": {
+        "mean": 1.9300000000000002,
+        "median": 1.8,
+        "min": 0.6,
+        "max": 4.6
+      },
+      "source_target_in_final": {
+        "mean": 1.83,
+        "median": 1.8,
+        "min": 0.2,
+        "max": 4.6
+      },
+      "direct_tested_in_final": {
+        "mean": 1.86,
+        "median": 1.8,
+        "min": 0.2,
+        "max": 4.6
+      },
+      "valid_source_shots": {
+        "mean": 3387.4,
+        "median": 3391.0,
+        "min": 3302.0,
+        "max": 3496.0
+      }
+    },
+    "head-to-head": {
+      "K": {
+        "mean": 1501.0,
+        "median": 1427.5,
+        "min": 533.0,
+        "max": 2621.0
+      },
+      "admitted": {
+        "mean": 644.45,
+        "median": 679.0,
+        "min": 277.0,
+        "max": 957.0
+      },
+      "tested_admitted": {
+        "mean": 584.95,
+        "median": 608.0,
+        "min": 277.0,
+        "max": 887.0
+      },
+      "gain_mHa": {
+        "mean": 15.41462480633453,
+        "median": 14.61686304266463,
+        "min": 10.380810098334692,
+        "max": 19.322480593157998
+      },
+      "direct_tested_original": {
+        "mean": 252.5,
+        "median": 252.0,
+        "min": 209.0,
+        "max": 283.0
+      },
+      "direct_tested_source_target": {
+        "mean": 128.9,
+        "median": 128.5,
+        "min": 110.0,
+        "max": 145.0
+      },
+      "source_target_in_pool": {
+        "mean": 107.6,
+        "median": 107.0,
+        "min": 79.0,
+        "max": 135.0
+      },
+      "source_target_in_final": {
+        "mean": 106.4,
+        "median": 107.0,
+        "min": 79.0,
+        "max": 131.0
+      },
+      "direct_tested_in_final": {
+        "mean": 106.95,
+        "median": 107.0,
+        "min": 80.0,
+        "max": 131.0
+      },
+      "valid_source_shots": {
+        "mean": 3387.4,
+        "median": 3391.0,
+        "min": 3302.0,
+        "max": 3496.0
+      }
+    },
+    "versus_HCI-next": {
+      "gain_mHa": {
+        "mean": 20.430519222557656,
+        "median": 20.29950087529775,
+        "min": 17.40880505461284,
+        "max": 23.24032381425667,
+        "wins": 20,
+        "ties": 0
+      },
+      "admitted": {
+        "mean": 995.65,
+        "median": 1021.0,
+        "min": 799.0,
+        "max": 1127.0,
+        "wins": 20,
+        "ties": 0
+      },
+      "tested_admitted": {
+        "mean": 838.1,
+        "median": 840.0,
+        "min": 659.0,
+        "max": 917.0,
+        "wins": 20,
+        "ties": 0
+      },
+      "recovery_fraction_pooled": 0.008145849495733127,
+      "recovery_pool_fraction_pooled": 0.008145849495733127
+    },
+    "versus_random": {
+      "gain_mHa": {
+        "mean": 20.252555596591343,
+        "median": 20.312949025507443,
+        "min": 17.11134492902673,
+        "max": 22.961706510079694,
+        "wins": 20,
+        "ties": 0
+      },
+      "admitted": {
+        "mean": 1045.8200000000002,
+        "median": 1054.5,
+        "min": 817.8,
+        "max": 1218.2,
+        "wins": 20,
+        "ties": 0
+      },
+      "tested_admitted": {
+        "mean": 888.2700000000001,
+        "median": 882.2,
+        "min": 747.8,
+        "max": 1030.4,
+        "wins": 20,
+        "ties": 0
+      },
+      "recovery_fraction_pooled": 0.014197051978277735,
+      "recovery_pool_fraction_pooled": 0.014972847168347557
+    }
+  },
+  "same_K": {
+    "gain_mHa": {
+      "QRE_minus_RAACS": {
+        "mean": 3.2855385428974144,
+        "median": 2.245460644313191,
+        "min": -2.6189522361690365,
+        "max": 9.38870206314224,
+        "greater": 16,
+        "ties": 0
+      },
+      "QRE_minus_HCI-next": {
+        "mean": 15.380318043037102,
+        "median": 14.616863042667294,
+        "min": 10.269868255701198,
+        "max": 19.322480593160662,
+        "greater": 20,
+        "ties": 0
+      },
+      "QRE_minus_random": {
+        "mean": 15.286015180436499,
+        "median": 14.563076798677788,
+        "min": 10.245142908631522,
+        "max": 19.092888943692188,
+        "greater": 20,
+        "ties": 0
+      }
+    },
+    "tested_admitted": {
+      "QRE_minus_RAACS": {
+        "mean": 146.5,
+        "median": 169.0,
+        "min": -139.0,
+        "max": 469.0,
+        "greater": 16,
+        "ties": 0
+      },
+      "QRE_minus_HCI-next": {
+        "mean": 582.65,
+        "median": 607.5,
+        "min": 276.0,
+        "max": 866.0,
+        "greater": 20,
+        "ties": 0
+      },
+      "QRE_minus_random": {
+        "mean": 574.26,
+        "median": 604.0,
+        "min": 260.6,
+        "max": 874.6,
+        "greater": 20,
+        "ties": 0
+      }
+    },
+    "admitted": {
+      "QRE_minus_RAACS": {
+        "mean": 178.0,
+        "median": 183.0,
+        "min": -69.0,
+        "max": 469.0,
+        "greater": 18,
+        "ties": 0
+      },
+      "QRE_minus_HCI-next": {
+        "mean": 642.15,
+        "median": 679.0,
+        "min": 276.0,
+        "max": 936.0,
+        "greater": 20,
+        "ties": 0
+      },
+      "QRE_minus_random": {
+        "mean": 633.76,
+        "median": 672.4000000000001,
+        "min": 260.6,
+        "max": 944.6,
+        "greater": 20,
+        "ties": 0
+      }
+    },
+    "direct_tested_in_final": {
+      "QRE_minus_RAACS": {
+        "mean": 50.0,
+        "median": 49.0,
+        "min": 18.0,
+        "max": 87.0,
+        "greater": 20,
+        "ties": 0
+      },
+      "QRE_minus_HCI-next": {
+        "mean": 106.75,
+        "median": 107.0,
+        "min": 80.0,
+        "max": 131.0,
+        "greater": 20,
+        "ties": 0
+      },
+      "QRE_minus_random": {
+        "mean": 106.54,
+        "median": 106.6,
+        "min": 80.0,
+        "max": 131.0,
+        "greater": 20,
+        "ties": 0
+      }
+    }
+  }
+}
